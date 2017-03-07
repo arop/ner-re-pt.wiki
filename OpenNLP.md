@@ -15,4 +15,8 @@
 
 File with sentences separated with a new line character. Entities separated with a `<Start:tag-name>` and `<END>` tags. Example:
 
-` <START:medicine> Augmentin-Duo <END> is a penicillin antibiotic that contains two medicines - <START:medicine> amoxicillin trihydrate <END> and <START:medicine> potassium clavulanate <END>. They work together to kill certain types of bacteria and are used to treat certain types of bacterial infections. `
+> `<START:person> Pierre Vinken <END> , 61 years old , will join the board as a nonexecutive director Nov. 29 .`
+
+> `Mr . <START:person> Vinken <END> is chairman of Elsevier N.V. , the Dutch publishing group .`
+
+> `<START:person> Rudolph Agnew <END> , 55 years old and former chairman of Consolidated Gold Fields PLC , was named a director of this British industrial conglomerate . `
