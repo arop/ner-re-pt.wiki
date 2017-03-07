@@ -12,7 +12,9 @@
 ## Convert HAREM dataset in Stanford NER input
 
 Used **corpus-processor**. [Download](https://github.com/dasdad/corpus-processor)
+
 Steps:
+
 1. Install ruby
 1. Install corpus-processor ruby-gem
 1. Change categories to be recognised (ex: TODO - path to yml)
