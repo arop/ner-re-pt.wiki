@@ -12,3 +12,24 @@ All of HAREM's resources can be downloaded [here](http://www.linguateca.pt/HAREM
 * **VALOR**: CLASSIFICACAO, MOEDA, QUANTIDADE, OUTRO
 * **OUTRO**
 
+Table form [here](http://www.linguateca.pt/aval_conjunta/HAREM/tabela.html)
+Examples for each one [here](http://www.linguateca.pt/aval_conjunta/HAREM/ExemplarioSegundoHAREM.pdf)
+
+# HAREM collection filter method
+Used [lxml](http://lxml.de/) for XML related methods
+
+1. Strip tags from unnecessary categories, types and subtypes
+    1. Removed categories: ['OBRA','COISA','ABSTRACCAO','OUTRO']
+    1. Removed types: ['CARGO','GRUPOCARGO','GRUPOMEMBRO','MEMBRO','GRUPOIND','POVO', 'EFEMERIDE','VIRTUAL']
+    1. Removed subtypes: ['REGIAO','OUTRO','AGUAMASSA','AGUACURSO','RELEVO','PLANETA','ADMINISTRACAO']
+1. For the remaining elements, remove unnecessary attributes
+    1. Removed: ['TIPO','SUBTIPO','COREL','TIPOREL','ID','COMENT']
+1. Stripped OMITIDO tag and everything inside it
+1. Deal with multiple category, type or subtype assignments 
+    1. Select the first option in each alternative
+1. Deal with the ALT tag
+    1. Select all ALT tags
+    1. For the ALT tags which don't have entities inside, select the first alternative
+    1. For the rest, calculate the number of entities inside each alternative and select the alternative which has the highest number of entities
+    1. Strip all ALT tags
+1. Output to file
