@@ -18,4 +18,4 @@ Steps:
 1. Install ruby
 1. Install corpus-processor ruby-gem
 1. Change categories to be recognised (ex: TODO - path to yml)
-1. Run command: `corpus-processor process <input-file> <output-file> --categories=<file.yml>
+1. Run command: `corpus-processor process <input-file> <output-file> --categories=<file.yml>`
