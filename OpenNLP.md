@@ -10,3 +10,9 @@
     1. *model.bin* - Input model name
     1. *corpus_test.txt* - Input dataset, in the right format, for evaluating the NER model
     1. *UTF-8* - Encoding of the model
+
+# OpenNLP dataset format
+
+File with sentences separated with a new line character. Entities separated with a `<Start:tag-name>` and `<END>` tags. Example:
+
+` <START:medicine> Augmentin-Duo <END> is a penicillin antibiotic that contains two medicines - <START:medicine> amoxicillin trihydrate <END> and <START:medicine> potassium clavulanate <END>. They work together to kill certain types of bacteria and are used to treat certain types of bacterial infections. `
