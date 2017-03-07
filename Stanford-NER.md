@@ -17,5 +17,5 @@ Steps:
 
 1. Install ruby
 1. Install corpus-processor ruby-gem
-1. Change categories to be recognised (ex: TODO - path to yml)
+1. Change categories to be recognised ([example](https://github.com/arop/ner-re-pt/blob/master/scripts/filter-harem/harem-to-conll/ymls/cats.yml))
 1. Run command: `corpus-processor process <input-file> <output-file> --categories=<file.yml>`
