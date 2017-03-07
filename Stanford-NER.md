@@ -11,7 +11,8 @@
 
 ## Convert HAREM dataset in Stanford NER input
 
-Used **corpus-processor**. [Download](https://github.com/dasdad/corpus-processor)
+In order to be able to run Stanford NER with the HAREM dataset as input, the dataset has to be converted in the correct format.
+For conversion, used **corpus-processor**. [Download](https://github.com/dasdad/corpus-processor)
 
 Steps:
 
