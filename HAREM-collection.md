@@ -14,11 +14,12 @@ It is comprised of 129 annotated documents. With texts in both native Portuguese
 * **VALOR**: CLASSIFICACAO, MOEDA, QUANTIDADE, OUTRO
 * **OUTRO**
 
-Table form [here](http://www.linguateca.pt/aval_conjunta/HAREM/tabela.html)
-Examples for each one [here](http://www.linguateca.pt/aval_conjunta/HAREM/ExemplarioSegundoHAREM.pdf)
+Table form [here](http://www.linguateca.pt/aval_conjunta/HAREM/tabela.html).
+
+Examples for each one [here](http://www.linguateca.pt/aval_conjunta/HAREM/ExemplarioSegundoHAREM.pdf).
 
 # HAREM collection filter method
-Used [lxml](http://lxml.de/) for XML related methods
+Used [lxml](http://lxml.de/) for XML related methods.
 
 1. Strip tags from unnecessary categories, types and subtypes
     1. Removed categories: ['OBRA','COISA','ABSTRACCAO','OUTRO']
