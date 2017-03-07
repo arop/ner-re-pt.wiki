@@ -9,6 +9,27 @@
     1. This command classifies the file *file_test.txt* using the CRF model generated in step 3.
     1. It also presents the evaluation regarding the **Precision**, **Recall** and **F1** for the multiple classes.
 
+## Stanford dataset format
+
+File with each line having a token and the respective entity type, being `O` the tokens which are not an entity. Example:
+> "I complained to Microsoft about Bill Gates."
+
+> `I	O`
+
+> `complained	O`
+
+> `to	O`
+
+> `Microsoft	ORGANIZATION`
+
+> `about	O`
+
+> `Bill	PERSON`
+
+> `Gates	PERSON`
+
+> `.	O`
+
 ## Convert HAREM dataset in Stanford NER input
 
 In order to be able to run Stanford NER with the HAREM dataset as input, the dataset has to be converted in the correct format.
