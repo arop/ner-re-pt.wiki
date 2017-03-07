@@ -1,0 +1,12 @@
+# Steps to run OpenNLP
+
+1. Download OpenNLP [here](https://opennlp.apache.org/)
+1. Run command to train model: `opennlp TokenNameFinderTrainer -model <model.bin> -lang <pt> -data <training_data.txt> -encoding <UTF-8>`
+    1. *model.bin* - Output model name
+    1. *pt* - Language of the model
+    1. *training_data.txt* - Input dataset, in the right format, for training the NER model
+    1. *UTF-8* - Encoding of the model
+1. Run command to perform NER: `opennlp TokenNameFinderEvaluator -encoding <UTF-8> -model <model.bin> -data <corpus_test.txt>`
+    1. *model.bin* - Input model name
+    1. *corpus_test.txt* - Input dataset, in the right format, for evaluating the NER model
+    1. *UTF-8* - Encoding of the model
