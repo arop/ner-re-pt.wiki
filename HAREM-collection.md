@@ -41,4 +41,4 @@ Other processes:
 * Remove unwanted spaces
 * Split dataset between train and test sets
 * To output dataset with only categories, only types or only subtypes, set the category to the desired level
-* Replace *&* with *&amp;*
+* Replace `&` with `&amp;`
