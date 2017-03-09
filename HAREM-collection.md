@@ -2,7 +2,7 @@ All of HAREM's resources can be downloaded [here](http://www.linguateca.pt/HAREM
 
 It is comprised of 129 annotated documents. With texts in both native Portuguese (pt-PT, ~60%) and brazilian Portuguese (br-PT, ~40%).
 
-# HAREM categories, types and subtypes
+## HAREM categories, types and subtypes
 * **ABSTRACAO**: DISCIPLINA, ESTADO, IDEIA, NOME, OUTRO
 * **ACONTECIMENTO**: EFEMERIDE, EVENTO, ORGANIZADO, OUTRO
 * **COISA**: CLASSE, MEMBROCLASSE, OBJECTO, SUBSTANCIA, OUTRO
@@ -18,7 +18,7 @@ Table form [here](http://www.linguateca.pt/aval_conjunta/HAREM/tabela.html).
 
 Examples for each one [here](http://www.linguateca.pt/aval_conjunta/HAREM/ExemplarioSegundoHAREM.pdf).
 
-# HAREM collection filter method
+## HAREM collection filter method
 Used [lxml](http://lxml.de/) for XML related methods.
 
 1. Strip tags from unnecessary categories, types and subtypes
@@ -36,3 +36,9 @@ Used [lxml](http://lxml.de/) for XML related methods.
     1. For the rest, calculate the number of entities inside each alternative and select the alternative which has the highest number of entities
     1. Strip all ALT tags
 1. Output to file
+
+Other processes:
+* Remove unwanted spaces
+* Split dataset between train and test sets
+* To output dataset with only categories, only types or only subtypes, set the category to the desired level
+* Replace *&* with *&amp;*
