@@ -72,6 +72,8 @@ Steps:
 
 Note: conversion from 'ISO-8859-1' to 'UTF-8' encoding: `iconv -f ISO-8859-1 -t UTF-8 <input> > <output>`
 
+Check [folder](https://github.com/arop/ner-re-pt/tree/master/tools/nltk) for more information.
+
 ## Average results:
 
 * **Categories**:
