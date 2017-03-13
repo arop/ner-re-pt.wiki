@@ -57,6 +57,7 @@ Steps:
 To train a NER chunking model, [NLTK trainer](https://github.com/japerk/nltk-trainer) was used.
 
 Steps:
+
 1. Download [NLTK trainer](https://github.com/japerk/nltk-trainer)
 1. Put training data in *nltk-data* folder
 1. Run command for training using *train_chunker.py*:
