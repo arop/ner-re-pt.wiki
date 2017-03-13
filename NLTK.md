@@ -72,3 +72,55 @@ Steps:
 
 Note: conversion from 'ISO-8859-1' to 'UTF-8' encoding: `iconv -f ISO-8859-1 -t UTF-8 <input> > <output>`
 
+## Average results:
+
+* **Categories**:
+    * NaiveBayes:
+        * IOB accuracy: 81.7%
+        * Precision: 32.8% 
+        * Recall: 35.7%
+        * F-measure: 34.2%
+    * Maxent:
+        * IOB accuracy: 80.3%
+        * Precision: 2.7% 
+        * Recall: 0.2%
+        * F-measure: 0.4%
+    * DecisionTree:
+        * IOB accuracy: 83.4%
+        * Precision: 20.2% 
+        * Recall: 18.2%
+        * F-measure: 19.4%
+
+* **Types**:
+    * NaiveBayes:
+        * IOB accuracy: 82.3%
+        * Precision: 32.2% 
+        * Recall: 32.9%
+        * F-measure: 32.5%
+    * Maxent:
+        * IOB accuracy: 80.9%
+        * Precision: 9.1% 
+        * Recall: 1.0%
+        * F-measure: 1.8%
+    * DecisionTree:
+        * IOB accuracy: 84.2%
+        * Precision: 20.2% 
+        * Recall: 19.1%
+        * F-measure: 19.6%
+
+* **SubTypes**:
+    * NaiveBayes:
+        * IOB accuracy: 90.5%
+        * Precision: 25.9% 
+        * Recall: 32.9%
+        * F-measure: 29.0%
+    * Maxent:
+        * IOB accuracy: 89.3%
+        * Precision: 1.1% 
+        * Recall: 1.4%
+        * F-measure: 1.2%
+    * DecisionTree:
+        * IOB accuracy: 90.3%
+        * Precision: 30.6% 
+        * Recall: 31.5%
+        * F-measure: 31.0%
