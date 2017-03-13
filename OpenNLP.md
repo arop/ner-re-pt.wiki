@@ -28,3 +28,5 @@ Using `re` *python* library, replace `<EM>` tags with appropriate `<START>` tags
 `newdata = re.sub(r"<EM CATEG=\"(\w+)\">", r"<START:\1>", newdata)`
 
 `newdata = newdata.replace("</EM>","<END>")`
+
+Check [folder](https://github.com/arop/ner-re-pt/tree/master/scripts/filter-harem/harem-to-opennlp) for this process.
