@@ -9,6 +9,8 @@
     1. This command classifies the file *file_test.txt* using the CRF model generated in step 3.
     1. It also presents the evaluation regarding the **Precision**, **Recall** and **F1** for the multiple classes.
 
+Check [folder](https://github.com/arop/ner-re-pt/tree/master/tools/stanford-ner) for more information.
+
 ## Stanford dataset format
 
 File with each line having a token and the respective entity type, being `O` the tokens which are not an entity. Example:
