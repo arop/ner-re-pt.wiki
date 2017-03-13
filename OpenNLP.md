@@ -32,3 +32,7 @@ Using `re` *python* library, replace `<EM>` tags with appropriate `<START>` tags
 `newdata = newdata.replace("</EM>","<END>")`
 
 Check [folder](https://github.com/arop/ner-re-pt/tree/master/scripts/filter-harem/harem-to-opennlp) for this process.
+
+## Observations
+
+Since OpenNLP requires a minimum of 15000 sentences to train, and the HAREM dataset only has approximately 4200 sentences, I was not able to train a NER model using this tool.
