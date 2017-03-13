@@ -11,6 +11,8 @@
     1. *corpus_test.txt* - Input dataset, in the right format, for evaluating the NER model
     1. *UTF-8* - Encoding of the model
 
+Check [folder](https://github.com/arop/ner-re-pt/tree/master/tools/open-nlp) for more information.
+
 ## OpenNLP dataset format
 
 File with sentences separated with a new line character. Entities separated with a `<Start:tag-name>` and `<END>` tags. Example:
