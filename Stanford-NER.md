@@ -42,6 +42,7 @@ Steps:
 1. Change categories to be recognised ([example](https://github.com/arop/ner-re-pt/blob/master/scripts/filter-harem/harem-to-conll/ymls/cats.yml))
 1. Run command: `corpus-processor process <input-file> <output-file> --categories=<file.yml>`
 
+Check [folder](https://github.com/arop/ner-re-pt/tree/master/scripts/filter-harem/harem-to-stanford) for more information.
 
 ## Average results
 
