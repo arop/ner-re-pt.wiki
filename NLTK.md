@@ -64,7 +64,7 @@ Steps:
     1. `python train_chunker.py <path-to-training-file> [--fileids <fileids>] [--reader <reader>] [--classifier <classifier] [--fraction <fraction>]`
         1. *path-to-training-file*: specifies path to training file (or files) relative to *nltk-data* folder
         1. *fileids*: regex expression to match the files inside the *path-to-training-file*, (if no expression is given, all files will be used)
-        1. *reader*: specify the reader for the corpus. In my case, since the corpus was in the Conll2002 iob format I chose *nltk.corpus.reader.conll.ConllChunkCorpusReader*. Note: For this reader I had to specify manually the categories used in the *__init__.py* file from *nltk-trainer*
+        1. *reader*: specify the reader for the corpus. In my case, since the corpus was in the Conll2002 iob format I chose *nltk.corpus.reader.conll.ConllChunkCorpusReader*. Note: For this reader I had to specify manually the categories used in the *\_\_init\_\_.py* file from *nltk-trainer*
         1. *classifier*: specify the classifier to use, options: *Maxent*, *DecisionTree*, *NaiveBayes*
         1. *fraction*: specifies the fraction of the corpus to use for training (default=1.0)
 
