@@ -20,3 +20,11 @@ File with sentences separated with a new line character. Entities separated with
 > `Mr . <START:person> Vinken <END> is chairman of Elsevier N.V. , the Dutch publishing group .`
 
 > `<START:person> Rudolph Agnew <END> , 55 years old and former chairman of Consolidated Gold Fields PLC , was named a director of this British industrial conglomerate . `
+
+## Convert HAREM dataset to OpenNLP format
+
+Using `re` *python* library, replace `<EM>` tags with appropriate `<START>` tags, and `</EM>` tags with `<END>` tags:
+
+`newdata = re.sub(r"<EM CATEG=\"(\w+)\">", r"<START:\1>", newdata)`
+
+`newdata = newdata.replace("</EM>","<END>")`
