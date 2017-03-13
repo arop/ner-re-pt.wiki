@@ -41,3 +41,16 @@ Steps:
 1. Install corpus-processor ruby-gem
 1. Change categories to be recognised ([example](https://github.com/arop/ner-re-pt/blob/master/scripts/filter-harem/harem-to-conll/ymls/cats.yml))
 1. Run command: `corpus-processor process <input-file> <output-file> --categories=<file.yml>`
+
+
+## Average results
+
+* **Categories**: 
+    * Precision: 0.5405
+    * Recall: 0.5203
+    * F-measure: 0.5302
+
+* **Filtered**:
+    * Precision: 0.6513
+    * Recall: 0.5703
+    * F-measure: 0.6081
