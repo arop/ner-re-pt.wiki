@@ -10,10 +10,10 @@ spacy requires standoff format for training. Main steps to convert from OpenNLP 
 
 For each sentence:
 
-1. Search until <START:tag> tag
+1. Search until \<START:tag\> tag
 1. Save starting position
 1. Delete matched tag
-1. Search for <END> tag
+1. Search for \<END\> tag
 1. Save end position
 1. Delete matched tag
 1. Save `standoff = (beginPos, endPos, tag)`
