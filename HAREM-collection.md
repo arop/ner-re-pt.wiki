@@ -19,6 +19,7 @@ Table form [here](http://www.linguateca.pt/aval_conjunta/HAREM/tabela.html).
 Examples for each one [here](http://www.linguateca.pt/aval_conjunta/HAREM/ExemplarioSegundoHAREM.pdf).
 
 ## HAREM collection filter method
+
 Used [lxml](http://lxml.de/) for XML related methods.
 
 1. Strip tags from unnecessary categories, types and subtypes
@@ -42,3 +43,5 @@ Other processes:
 * Split dataset between train and test sets
 * To output dataset with only categories, only types or only subtypes, set the category to the desired level
 * Replace `&` with `&amp;`
+
+Check [scripts for filtration folder](https://github.com/arop/ner-re-pt/tree/master/scripts/filter-harem/src). Use [these commands](https://github.com/arop/ner-re-pt/tree/master/scripts/filter-harem/run-scripts) to run the scripts.
