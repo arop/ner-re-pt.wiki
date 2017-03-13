@@ -8,7 +8,7 @@ For more information check [here](http://www.nltk.org/install.html).
 
 ## NLTK dataset format
 
-The input dataset for training the NER model must contain a token per line, and having the POS tag and the NER tag with BIO tagging scheme. Example from CoNLL 2002, dutch corpus:
+The input dataset for training the NER model must contain a token per line, and having the POS tag and the NER tag with BIO tagging scheme. Leave blank line to separate sentences. Example from CoNLL 2002, dutch corpus:
 
 > "Eddy Bonte is woordvoerder van Hogeschool."
 
@@ -27,6 +27,7 @@ The input dataset for training the NER model must contain a token per line, and 
 > Hogeschool N B-ORG
 
 > . Punc O
+
 
 ## Convert HAREM dataset in NLTK input
 
@@ -51,6 +52,7 @@ Steps:
     1. Iterate through both files simultaneously
     1. For each line set *token POS-tag BIO-entity-tag*
 
+*Notes*: In order to get sentence segmentation, first it was performed sentence segmentation using *nltk* in the OpenNLP format. Then the file was used where a special tag (--SENTENCE--) was added and then replaced with a blank line.
 
 ## Train NER model with NLTK
 
