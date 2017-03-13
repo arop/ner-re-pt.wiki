@@ -18,3 +18,10 @@ Main repository folders:
     * _open-nlp_: folder to keep open-nlp related data/scripts
     * _spacy_: folder to keep spacy related data/scripts
     * _stanford-ner_: folder to keep stanford NER related data/scripts
+
+All programs were intended to be ran across HAREM with four different categories:
+
+* **Categories**: use only categories
+* **Types**: use only types
+* **Subtypes**: use only subtypes
+* **Filtered**: use filtered categories
