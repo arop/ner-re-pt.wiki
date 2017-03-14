@@ -49,11 +49,11 @@ Check [folder](https://github.com/arop/ner-re-pt/tree/master/scripts/filter-hare
 ## Average results
 
 * **Categories**: 
-    * Precision: 0.5405
-    * Recall: 0.5203
-    * F-measure: 0.5302
+    * Precision: 54.05%
+    * Recall: 52.03%
+    * F-measure: 53.02%
 
 * **Filtered**:
-    * Precision: 0.6513
-    * Recall: 0.5703
-    * F-measure: 0.6081
+    * Precision: 65.13%
+    * Recall: 57.03%
+    * F-measure: 60.81%
