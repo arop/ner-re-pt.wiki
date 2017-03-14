@@ -57,3 +57,15 @@ Check [folder](https://github.com/arop/ner-re-pt/tree/master/scripts/filter-hare
     * Precision: 65.13%
     * Recall: 57.03%
     * F-measure: 60.81%
+
+* **Types**:
+    * Precision: 25.25%
+    * Recall: 36.16%
+    * F-measure: 29.74%
+
+* **Subtypes**:
+    * Precision: 26.46%
+    * Recall: 22.74%
+    * F-measure: 24.46%
+
+**Note**: Since _types_ and _subtypes_ were too computationally demanding to run, a different _prop_ file was used in order to decrease the number of features and thus reduce the number of computational variables.
