@@ -33,6 +33,19 @@ Using `re` *python* library, replace `<EM>` tags with appropriate `<START>` tags
 
 Check [folder](https://github.com/arop/ner-re-pt/tree/master/scripts/filter-harem/harem-to-opennlp) for this process.
 
-## Observations
+## Average results
 
-Since OpenNLP requires a minimum of 15000 sentences to train, and the HAREM dataset only has approximately 4200 sentences, I was not able to train a NER model using this tool.
+* **Categories**: 
+    * Precision: 45.42%
+    * Recall: 47.60%
+    * F-measure: 46.49%
+
+* **Types**:
+    * Precision: 42.16%
+    * Recall: 43.17%
+    * F-measure: 42.66%
+
+* **Subtypes**:
+    * Precision: 62.48%
+    * Recall: 35.24%
+    * F-measure: 45.06%
