@@ -51,3 +51,8 @@ __NOTES__: _start_ and end tags __must__ have a space before and after the tag, 
     * Precision: 62.48%
     * Recall: 35.24%
     * F-measure: 45.06%
+
+* **Filtered**:
+    * Precision: 61.40%
+    * Recall: 48.24%
+    * F-measure: 54.03%
