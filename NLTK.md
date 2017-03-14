@@ -126,3 +126,20 @@ Check [folder](https://github.com/arop/ner-re-pt/tree/master/tools/nltk) for mor
         * Precision: 30.6% 
         * Recall: 31.5%
         * F-measure: 31.0%
+
+* **Filtered**:
+    * NaiveBayes:
+        * IOB accuracy: 84.7%
+        * Precision: 34.5% 
+        * Recall: 43.9%
+        * F-measure: 38.6%
+    * Maxent:
+        * IOB accuracy: 85.6%
+        * Precision: 1.6% 
+        * Recall: 0.1%
+        * F-measure: 0.2%
+    * DecisionTree:
+        * IOB accuracy: 88.2%
+        * Precision: 25.6% 
+        * Recall: 23.2%
+        * F-measure: 24.3%
