@@ -33,6 +33,8 @@ Using `re` *python* library, replace `<EM>` tags with appropriate `<START>` tags
 
 Check [folder](https://github.com/arop/ner-re-pt/tree/master/scripts/filter-harem/harem-to-opennlp) for this process.
 
+_NOTES_: start and end tags _must_ have a space before and after the tag, or else it won't work.
+
 ## Average results
 
 * **Categories**: 
