@@ -33,6 +33,11 @@ File with each line having a token and the respective entity type, being `O` the
 > `.	O`
 
 ## Convert HAREM dataset in Stanford NER input
+### New version
+
+In order to evaluate using _[conlleval](https://github.com/arop/ner-re-pt/blob/master/scripts/evaluation/conlleval)_ script, the same tokenization has to be present either in the golden data and the output of Stanford. So, for that to happen, I used the StanfordCoreNLP tokenizer in both the training and testing (golden and output) dataset. Also, I converted the tokenized text into conll format using [this script](https://github.com/arop/ner-re-pt/blob/master/tools/stanford-ner/src/token-to-conll.py).
+
+### Previous version
 
 In order to be able to run Stanford NER with the HAREM dataset as input, the dataset has to be converted in the correct format.
 For conversion, used **corpus-processor**. [Download](https://github.com/dasdad/corpus-processor)
@@ -46,26 +51,21 @@ Steps:
 
 Check [folder](https://github.com/arop/ner-re-pt/tree/master/scripts/filter-harem/harem-to-stanford) for more information.
 
+## Convert HAREM dataset in Stanford NER input
+
 ## Average results
 
+Check all the results [here](https://github.com/arop/ner-re-pt/tree/master/scripts/evaluation/results/stanford-ner).
+
+**Repeat 1:**
 * **Categories**: 
-    * Precision: 54.05%
-    * Recall: 52.03%
-    * F-measure: 53.02%
+    * Precision: 64.36%
+    * Recall: 59.25%
+    * F-measure: 61.67%
 
 * **Filtered**:
-    * Precision: 65.13%
-    * Recall: 57.03%
-    * F-measure: 60.81%
-
-* **Types**:
-    * Precision: 25.25%
-    * Recall: 36.16%
-    * F-measure: 29.74%
-
-* **Subtypes**:
-    * Precision: 26.46%
-    * Recall: 22.74%
-    * F-measure: 24.46%
+    * Precision: 74.12%
+    * Recall: 56.46%
+    * F-measure: 64.05%
 
 **Note**: Since _types_ and _subtypes_ were too computationally demanding to run, a different _prop_ file was used in order to decrease the number of features and thus reduce the number of computational variables.
