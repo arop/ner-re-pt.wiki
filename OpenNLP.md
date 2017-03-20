@@ -38,21 +38,21 @@ __NOTES__: _start_ and end tags __must__ have a space before and after the tag, 
 ## Average results
 
 * **Categories**: 
-    * Precision: 45.42%
-    * Recall: 47.60%
-    * F-measure: 46.49%
+    * Precision: 63.96%
+    * Recall: 55.32%
+    * F-measure: 59.31%
 
 * **Types**:
-    * Precision: 42.16%
-    * Recall: 43.17%
-    * F-measure: 42.66%
+    * Precision: 57.80%
+    * Recall: 45.41%
+    * F-measure: 50.85%
 
 * **Subtypes**:
-    * Precision: 62.48%
-    * Recall: 35.24%
-    * F-measure: 45.06%
+    * Precision: 78.39%
+    * Recall: 34.38%
+    * F-measure: 47.57%
 
 * **Filtered**:
-    * Precision: 61.40%
-    * Recall: 48.24%
-    * F-measure: 54.03%
+    * Precision: 78.19%
+    * Recall: 49.84%
+    * F-measure: 60.80%
