@@ -25,6 +25,8 @@ File with sentences separated with a new line character. Entities separated with
 
 ## Convert HAREM dataset to OpenNLP format
 
+### Step 1 - Change tags
+
 Using `re` *python* library, replace `<EM>` tags with appropriate `<START>` tags, and `</EM>` tags with `<END>` tags:
 
 `newdata = re.sub(r"<EM CATEG=\"(\w+)\">", r"<START:\1>", newdata)`
@@ -33,7 +35,19 @@ Using `re` *python* library, replace `<EM>` tags with appropriate `<START>` tags
 
 Check [folder](https://github.com/arop/ner-re-pt/tree/master/scripts/filter-harem/harem-to-opennlp) for this process.
 
-__NOTES__: _start_ and end tags __must__ have a space before and after the tag, or else it won't work.
+### Step 2 - Sentence segmentation
+
+After replacing the tags, sentence segmentation has to be performed. NLTK was used for this effect, in [this script](https://github.com/arop/ner-re-pt/blob/master/tools/open-nlp/src/sentence-segmentation.py). 
+
+Since the segmentation was not perfect, I had to join faulty segmentations using [this script](https://github.com/arop/ner-re-pt/blob/master/tools/open-nlp/src/join-faulty-sentences.py).
+
+Then, since the _start_ and end tags __must__ have a space before and after the tag (or else it **won't** work), I did that using [this script](https://github.com/arop/ner-re-pt/blob/master/tools/open-nlp/src/clean-doc.py). 
+
+Finally, in order to provide the input for the OpenNLP's _TokenNameFinder_, I removed the tags from the test set, check the script [here](https://github.com/arop/ner-re-pt/blob/master/tools/open-nlp/src/output-no-tags.py).
+
+## OpenNLP to Conll
+
+In order to evaluate the results using the _[conlleval](https://github.com/arop/ner-re-pt/blob/master/tools/open-nlp/src/output-no-tags.py)_ script, I had to convert the OpenNLP's output to Conll. Check [here](https://github.com/arop/ner-re-pt/blob/master/tools/open-nlp/src/tokenize_from_opennlp_format.py) for the script.
 
 ## Average results
 
