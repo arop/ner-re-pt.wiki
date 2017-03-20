@@ -1,3 +1,3 @@
-In order to have a better, stable, comparable estimation of the output of the NER from all the tools, all output was converted to the conll format and evaluated using _[conlleval](https://github.com/arop/ner-re-pt/blob/master/scripts/evaluation/conlleval)_ script. Also, repeated 10-fold cross validation was performed and then an average of the results was obtained.
+In order to have a better, stable, comparable estimation of the output of the NER from all the tools, all output was converted to the conll format and evaluated using _[conlleval](https://github.com/arop/ner-re-pt/blob/master/scripts/evaluation/conlleval)_ script. Also, **repeated 10-fold cross validation** was performed and then an average of the results was obtained.
 
 All results can be accessed [here](https://github.com/arop/ner-re-pt/tree/master/scripts/evaluation).
