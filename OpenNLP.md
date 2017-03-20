@@ -51,7 +51,7 @@ In order to evaluate the results using the _[conlleval](https://github.com/arop/
 
 ## Average results
 
-** Repeat 1: **
+**Repeat 1:**
 * **Categories**: 
     * Precision: 63.96%
     * Recall: 55.32%
