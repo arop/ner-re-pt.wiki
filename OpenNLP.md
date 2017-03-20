@@ -41,7 +41,7 @@ After replacing the tags, sentence segmentation has to be performed. NLTK was us
 
 Since the segmentation was not perfect, I had to join faulty segmentations using [this script](https://github.com/arop/ner-re-pt/blob/master/tools/open-nlp/src/join-faulty-sentences.py).
 
-Then, since the _start_ and end tags __must__ have a space before and after the tag (or else it **won't** work), I did that using [this script](https://github.com/arop/ner-re-pt/blob/master/tools/open-nlp/src/clean-doc.py). 
+Then, since the _start_ and _end_ tags __must__ have a space before and after the tag (or else it **won't** work), I did that using [this script](https://github.com/arop/ner-re-pt/blob/master/tools/open-nlp/src/clean-doc.py). 
 
 Finally, in order to provide the input for the OpenNLP's _TokenNameFinder_, I removed the tags from the test set, check the script [here](https://github.com/arop/ner-re-pt/blob/master/tools/open-nlp/src/output-no-tags.py).
 
@@ -51,6 +51,7 @@ In order to evaluate the results using the _[conlleval](https://github.com/arop/
 
 ## Average results
 
+** Repeat 1: **
 * **Categories**: 
     * Precision: 63.96%
     * Recall: 55.32%
