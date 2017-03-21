@@ -37,20 +37,23 @@ Steps:
 
 1. Tokenize and POS tagging
     1. Remove all tags from HAREM dataset, in order to tokenize file
-    1. Tokenize dataset using *nltk.tokenize.word_tokenizer* 
+    1. Tokenize dataset using *nltk.tokenize.word_tokenizer* ([script](https://github.com/arop/ner-re-pt/blob/master/tools/nltk/src/tokenize_from_opennlp_format.py))
     1. Use the resulting tokenized text, perform POS tagging
-        1. Train POS model using *floresta* corpus from *nltk.corpus*
-        1. Tag resulting file from step 2
+        1. Train POS model using *floresta* corpus from *nltk.corpus* ([script](https://github.com/arop/ner-re-pt/blob/master/tools/nltk/src/create_pos_tagger_model.py))
+        1. Tag resulting file from step 2 ([script](https://github.com/arop/ner-re-pt/blob/master/tools/nltk/src/pos-tagging-docs.py))
 1. Tokenize keeping the entities
-    1. Tokenize dataset using *nltk.tokenize.word_tokenizer* 
+    1. Tokenize dataset using *nltk.tokenize.word_tokenizer* ([script](https://github.com/arop/ner-re-pt/blob/master/tools/nltk/src/tokenize_from_opennlp_format.py))
     1. Join tokenized entity tags
     1. Transform dataset, matching the entity tags using regex, giving tags to each token
         1. For token after entity tag give *B-tag*
         1. For token after first entity token (previous step) give *I-tag*
         1. Give *O* tag for other tokens
-1. Join POS tagged file with entity tagged file
+1. Join POS tagged file with entity tagged file ([script](https://github.com/arop/ner-re-pt/blob/master/tools/nltk/src/join-pos-categories.py))
     1. Iterate through both files simultaneously
     1. For each line set *token POS-tag BIO-entity-tag*
+
+The tokenizing with and without categories was done simultaneously.
+Also, the golden test data was created in the conll format ([script](https://github.com/arop/ner-re-pt/blob/master/tools/nltk/src/out-conll-gold.py))
 
 *Notes*: In order to get sentence segmentation, first it was performed sentence segmentation using *nltk* in the OpenNLP format. Then the file was used where a special tag (--SENTENCE--) was added and then replaced with a blank line.
 
