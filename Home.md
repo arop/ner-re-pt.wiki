@@ -4,9 +4,11 @@ This wiki documents the development process for my master's thesis. Firstly, the
 
 Main repository folders:
 
+* _brat_: annotation tool and annotated SIGARRA's news
 * _datasets_: Keeps the datasets used
 * _scripts_:
     * _extra_: scripts not yet used
+    * _evaluation_: scripts to compute the evaluation of all tools, using the _[conlleval](https://github.com/arop/ner-re-pt/blob/master/scripts/evaluation/conlleval)_ script
     * _filter-harem_: scripts to manipulate HAREM dataset
         * _harem-to-opennlp_: transform HAREM in opennlp input format
         * _harem-to-standoff_: transform HAREM in standoff format, used in spacy
