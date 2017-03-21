@@ -39,7 +39,7 @@ Used [lxml](http://lxml.de/) for XML related methods.
 1. Output to file
 
 Other processes:
-* Remove unwanted spaces ([script](https://github.com/arop/ner-re-pt/blob/master/scripts/filter-harem/src/remove_unwanted_spaces.py)
+* Remove unwanted spaces ([script](https://github.com/arop/ner-re-pt/blob/master/scripts/filter-harem/src/remove_unwanted_spaces.py))
 * Split dataset between train and test sets ([script](https://github.com/arop/ner-re-pt/blob/master/scripts/filter-harem/src/split_train_test.py))
 * To output dataset with only categories, only types or only subtypes, set the category to the desired level
 * Replace `&` with `&amp;`
