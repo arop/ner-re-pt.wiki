@@ -31,7 +31,7 @@ Used [lxml](http://lxml.de/) for XML related methods.
 1. Stripped OMITIDO tag and everything inside it
 1. Deal with multiple category, type or subtype assignments 
     1. Select the first option in each alternative
-1. Deal with the ALT tag
+1. Deal with the ALT tag ([script](https://github.com/arop/ner-re-pt/blob/master/scripts/filter-harem/src/filter_alt_tags.py))
     1. Select all ALT tags
     1. For the ALT tags which don't have entities inside, select the first alternative
     1. For the rest, calculate the number of entities inside each alternative and select the alternative which has the highest number of entities
@@ -39,8 +39,8 @@ Used [lxml](http://lxml.de/) for XML related methods.
 1. Output to file
 
 Other processes:
-* Remove unwanted spaces
-* Split dataset between train and test sets
+* Remove unwanted spaces ([script](https://github.com/arop/ner-re-pt/blob/master/scripts/filter-harem/src/remove_unwanted_spaces.py)
+* Split dataset between train and test sets ([script](https://github.com/arop/ner-re-pt/blob/master/scripts/filter-harem/src/split_train_test.py))
 * To output dataset with only categories, only types or only subtypes, set the category to the desired level
 * Replace `&` with `&amp;`
 
