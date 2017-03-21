@@ -76,6 +76,18 @@ Steps:
 
 Check [folder](https://github.com/arop/ner-re-pt/tree/master/tools/nltk) for more information.
 
+## Perform NER 
+
+Steps:
+
+1. Load chunker model using *pickle*; `pickle.load(open(model_path))`
+1. Load input dataset (already tokenized and POS-tagged, done in training step)
+1. Perform NER; `chunker.parse(tagged)`
+1. The parser returns the result in a tree format, which was converted to the CoNLL format using `nltk.chunk.util.tree2conlltags(ner_result)`
+1. Output to file
+
+Check script [here](https://github.com/arop/ner-re-pt/tree/master/tools/nltk/train/test_chunker.py).
+
 ## Average results:
 
 Check all results [here](https://github.com/arop/ner-re-pt/tree/master/scripts/evaluation/results/nltk).
