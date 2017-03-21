@@ -76,6 +76,8 @@ Check [folder](https://github.com/arop/ner-re-pt/tree/master/tools/nltk) for mor
 
 ## Average results:
 
+Check all results [here](https://github.com/arop/ner-re-pt/tree/master/scripts/evaluation/results/nltk).
+
 **Repeat 1:**
 * **Categories**: TODO
 
