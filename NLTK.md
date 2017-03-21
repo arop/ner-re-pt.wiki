@@ -69,7 +69,7 @@ Steps:
     1. `python train_chunker.py <path-to-training-file> [--fileids <fileids>] [--reader <reader>] [--classifier <classifier]`
         1. *path-to-training-file*: specifies path to training file (or files) relative to *nltk-data* folder or current path. (file has to be in UTF-8 encoding)
         1. *fileids*: regex expression to match the files inside the *path-to-training-file*, (if no expression is given, all files will be used)
-        1. *reader*: specify the reader for the corpus. In my case, since the corpus was in the Conll2002 iob format I chose *nltk.corpus.reader.conll.ConllChunkCorpusReader*. Note: For this reader I had to specify the categories used in the *[\_\_init\_\_.py](https://github.com/arop/ner-re-pt/blob/master/tools/nltk/train/nltk_trainer/__init__.py)* file from *nltk-trainer*
+        1. *reader*: specify the reader for the corpus. In my case, since the corpus was in the Conll2002 iob format I chose *nltk.corpus.reader.conll.ConllChunkCorpusReader*. Note: For this reader I had to specify the categories used in the *[\_\_init\_\_.py](https://github.com/arop/ner-re-pt/blob/master/tools/nltk/train/nltk_trainer/__init__.py)* file from *nltk-trainer*, using [script](https://github.com/arop/ner-re-pt/blob/master/tools/nltk/train/change_categories.py)
         1. *classifier*: specify the classifier to use, options: *Maxent*, *DecisionTree*, *NaiveBayes*
 
 *Note*: conversion from 'ISO-8859-1' to 'UTF-8' encoding: `iconv -f ISO-8859-1 -t UTF-8 <input> > <output>`
