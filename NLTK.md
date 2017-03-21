@@ -64,7 +64,7 @@ To train a NER chunking model, [NLTK trainer](https://github.com/japerk/nltk-tra
 Steps:
 
 1. Download [NLTK trainer](https://github.com/japerk/nltk-trainer)
-1. Put training data in *nltk-data* folder
+1. (*Opcional*) Put training data in *nltk-data* folder
 1. Run command for training using [*train_chunker.py*](https://github.com/arop/ner-re-pt/blob/master/tools/nltk/train/train_chunker.py) ([command script](https://github.com/arop/ner-re-pt/blob/master/tools/nltk/train/run-nltk-train-conll.sh)):
     1. `python train_chunker.py <path-to-training-file> [--fileids <fileids>] [--reader <reader>] [--classifier <classifier]`
         1. *path-to-training-file*: specifies path to training file (or files) relative to *nltk-data* folder or current path. (file has to be in UTF-8 encoding)
