@@ -4,22 +4,22 @@ This wiki documents the development process for my master's thesis. Firstly, the
 
 Main repository folders:
 
-* _brat_: annotation tool and annotated SIGARRA's news
-* _datasets_: Keeps the datasets used
-* _scripts_:
-    * _extra_: scripts not yet used
-    * _evaluation_: scripts to compute the evaluation of all tools, using the _[conlleval](https://github.com/arop/ner-re-pt/blob/master/scripts/evaluation/conlleval)_ script
-    * _filter-harem_: scripts to manipulate HAREM dataset
-        * _harem-to-opennlp_: transform HAREM in opennlp input format
-        * _harem-to-standoff_: transform HAREM in standoff format, used in spacy
-        * _harem-to-stanford_: transform HAREM in conll format, used in stanfordNER
-        * _src_: source files for scripts
-        * _run-scripts_: commands to run scripts
-* _tools_:
-    * _nltk_: folder to keep nltk related data/scripts
-    * _open-nlp_: folder to keep open-nlp related data/scripts
-    * _spacy_: folder to keep spacy related data/scripts
-    * _stanford-ner_: folder to keep stanford NER related data/scripts
+* _[brat](https://github.com/arop/ner-re-pt/tree/master/brat)_: annotation tool and annotated SIGARRA's news
+* _[datasets](https://github.com/arop/ner-re-pt/tree/master/datasets)_: Keeps the datasets used
+* _[scripts](https://github.com/arop/ner-re-pt/tree/master/scripts)_:
+    * _[extra](https://github.com/arop/ner-re-pt/tree/master/scripts/extra)_: scripts not yet used
+    * _[evaluation](https://github.com/arop/ner-re-pt/tree/master/scripts/evaluation)_: scripts to compute the evaluation of all tools, using the _[conlleval](https://github.com/arop/ner-re-pt/blob/master/scripts/evaluation/conlleval)_ script
+    * _[filter-harem](https://github.com/arop/ner-re-pt/tree/master/scripts/filter-harem)_: scripts to manipulate HAREM dataset
+        * _[harem-to-opennlp](https://github.com/arop/ner-re-pt/tree/master/scripts/filter-harem/harem-to-opennlp)_: transform HAREM in opennlp input format
+        * _[harem-to-standoff](https://github.com/arop/ner-re-pt/tree/master/scripts/filter-harem/harem-to-standoff)_: transform HAREM in standoff format, used in spacy
+        * _[harem-to-stanford](https://github.com/arop/ner-re-pt/tree/master/scripts/filter-harem/harem-to-stanford)_: transform HAREM in conll format, used in stanfordNER
+        * _[src](https://github.com/arop/ner-re-pt/tree/master/scripts/filter-harem/src)_: source files for scripts
+        * _[run-scripts](https://github.com/arop/ner-re-pt/tree/master/scripts/filter-harem/run-scripts)_: commands to run scripts
+* _[tools](https://github.com/arop/ner-re-pt/tree/master/tools)_:
+    * _[nltk](https://github.com/arop/ner-re-pt/tree/master/tools/nltk)_: folder to keep nltk related data/scripts
+    * _[open-nlp](https://github.com/arop/ner-re-pt/tree/master/tools/open-nlp)_: folder to keep open-nlp related data/scripts
+    * _[spacy](https://github.com/arop/ner-re-pt/tree/master/tools/spacy)_: folder to keep spacy related data/scripts
+    * _[stanford-ner](https://github.com/arop/ner-re-pt/tree/master/tools/stanford-ner)_: folder to keep stanford NER related data/scripts
 
 All programs were intended to be ran across HAREM with four different categories:
 
