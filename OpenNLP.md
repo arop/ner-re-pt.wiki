@@ -1,12 +1,16 @@
 ## Steps to run OpenNLP
 
-1. Download OpenNLP [here](https://opennlp.apache.org/)
-1. Run command to train model: `opennlp TokenNameFinderTrainer -model <model.bin> -lang <pt> -data <training_data.txt> -encoding <UTF-8>`
+1. Download OpenNLP [here](https://opennlp.apache.org/).
+1. Run command to train model ([script](https://github.com/arop/ner-re-pt/blob/master/tools/open-nlp/train/run-open-nlp-train.sh)): `opennlp TokenNameFinderTrainer -model <model.bin> -lang <pt> -data <training_data.txt> -encoding <UTF-8>`
     1. *model.bin* - Output model name
     1. *pt* - Language of the model
     1. *training_data.txt* - Input dataset, in the right format, for training the NER model
     1. *UTF-8* - Encoding of the model
-1. Run command to perform NER: `opennlp TokenNameFinderEvaluator -encoding <UTF-8> -model <model.bin> -data <corpus_test.txt>`
+1. Run command to perform NER ([script](https://github.com/arop/ner-re-pt/blob/master/tools/open-nlp/train/run-open-nlp-ner.sh)): `opennlp TokenNameFinder <model.bin> < <corpus_test.txt> > <output file>`
+    1. *model.bin* - Input model name
+    1. *corpus_test.txt* - Input dataset, in the right format, for evaluating the NER model (**Note:** it has to be in **UTF-8**)
+    1. *output file* - Output file for the tagged text
+1. Run command to evaluate NER ([script](https://github.com/arop/ner-re-pt/blob/master/tools/open-nlp/train/run-open-nlp-test.sh)): `opennlp TokenNameFinderEvaluator -encoding <UTF-8> -model <model.bin> -data <corpus_test.txt>`
     1. *model.bin* - Input model name
     1. *corpus_test.txt* - Input dataset, in the right format, for evaluating the NER model
     1. *UTF-8* - Encoding of the model
@@ -50,6 +54,8 @@ Finally, in order to provide the input for the OpenNLP's _TokenNameFinder_, I re
 In order to evaluate the results using the _[conlleval](https://github.com/arop/ner-re-pt/blob/master/tools/open-nlp/src/output-no-tags.py)_ script, I had to convert the OpenNLP's output to Conll. Check [here](https://github.com/arop/ner-re-pt/blob/master/tools/open-nlp/src/tokenize_from_opennlp_format.py) for the script.
 
 ## Average results
+
+Check [this folder](https://github.com/arop/ner-re-pt/tree/master/scripts/evaluation/results/open-nlp) for all results.
 
 **Repeat 1:**
 * **Categories**: 
