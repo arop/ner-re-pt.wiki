@@ -59,21 +59,21 @@ Check [this folder](https://github.com/arop/ner-re-pt/tree/master/scripts/evalua
 
 **Repeat 1:**
 * **Categories**: 
-    * Precision: 63.96%
-    * Recall: 55.32%
-    * F-measure: 59.31%
+    * Precision: 53.69%
+    * Recall: 50.17%
+    * F-measure: 51.85%
 
 * **Types**:
-    * Precision: 57.80%
-    * Recall: 45.41%
-    * F-measure: 50.85%
+    * Precision: 48.76%
+    * Recall: 43.03%
+    * F-measure: 45.70%
 
 * **Subtypes**:
-    * Precision: 78.39%
-    * Recall: 34.38%
-    * F-measure: 47.57%
+    * Precision: 66.34%
+    * Recall: 33.08%
+    * F-measure: 44.01%
 
 * **Filtered**:
-    * Precision: 78.19%
-    * Recall: 49.84%
-    * F-measure: 60.80%
+    * Precision: 67.55%
+    * Recall: 45.25%
+    * F-measure: 54.14%
