@@ -93,22 +93,58 @@ Check script [here](https://github.com/arop/ner-re-pt/tree/master/tools/nltk/tra
 Check all results [here](https://github.com/arop/ner-re-pt/tree/master/scripts/evaluation/results/nltk).
 
 **Repeat 1:**
-* **Categories**: TODO
+* **Categories**: 
+    * NaiveBayes:
+        * Precision: 27.69% 
+        * Recall: 29.33%
+        * F-measure: 28.44%
+    * Maxent:
+        * Precision: 21.43% 
+        * Recall: 0.74%
+        * F-measure: 1.42%
+    * DecisionTree:
+        * Precision: 21.94% 
+        * Recall: 24.82%
+        * F-measure: 23.09%
 
-* **Types**: TODO
+* **Types**: 
+    * NaiveBayes:
+        * Precision: 27.71% 
+        * Recall: 26.23%
+        * F-measure: 26.91%
+    * Maxent:
+        * Precision: 9.96% 
+        * Recall: 0.91%
+        * F-measure: 1.65%
+    * DecisionTree:
+        * Precision: 15.18% 
+        * Recall: 20.17%
+        * F-measure: 17.24%
 
-* **SubTypes**: TODO
+* **SubTypes**: 
+    * NaiveBayes:
+        * Precision: 20.15% 
+        * Recall: 18.81%
+        * F-measure: 19.30%
+    * Maxent:
+        * Precision: 0.08% 
+        * Recall: 0.08%
+        * F-measure: 0.07%
+    * DecisionTree:
+        * Precision: 22.79% 
+        * Recall: 31.05%
+        * F-measure: 25.73%
 
 * **Filtered**:
     * NaiveBayes:
-        * Precision: 31.28% 
-        * Recall: 43.73%
-        * F-measure: 36.11%
+        * Precision: 26.72% 
+        * Recall: 32.64%
+        * F-measure: 29.18%
     * Maxent:
-        * Precision: 74.73% 
-        * Recall: 0.93%
-        * F-measure: 1.84%
+        * Precision: 8.31% 
+        * Recall: 0.10%
+        * F-measure: 0.19%
     * DecisionTree:
-        * Precision: 59.23% 
-        * Recall: 39.69%
-        * F-measure: 47.47%
+        * Precision: 25.61% 
+        * Recall: 26.23%
+        * F-measure: 25.85%
