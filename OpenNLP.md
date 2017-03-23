@@ -57,23 +57,24 @@ In order to evaluate the results using the _[conlleval](https://github.com/arop/
 
 Check [this folder](https://github.com/arop/ner-re-pt/tree/master/scripts/evaluation/results/open-nlp) for all results.
 
-**Repeat 1:**
+Results after 4 repeats: 
+
 * **Categories**: 
-    * Precision: 53.69%
-    * Recall: 50.17%
-    * F-measure: 51.85%
+    * Precision: 50.57%
+    * Recall: 46.93%
+    * F-measure: 48.66%
 
 * **Types**:
-    * Precision: 48.76%
-    * Recall: 43.03%
-    * F-measure: 45.70%
+    * Precision: 48.54%
+    * Recall: 42.46%
+    * F-measure: 45.27%
 
 * **Subtypes**:
-    * Precision: 66.34%
-    * Recall: 33.08%
-    * F-measure: 44.01%
+    * Precision: 68.33%
+    * Recall: 35.25%
+    * F-measure: 46.31%
 
 * **Filtered**:
-    * Precision: 67.55%
-    * Recall: 45.25%
-    * F-measure: 54.14%
+    * Precision: 64.56%
+    * Recall: 44.78%
+    * F-measure: 52.77%
