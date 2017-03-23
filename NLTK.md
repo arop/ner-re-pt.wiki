@@ -149,3 +149,5 @@ Results after 4 repeats:
         * Precision: 27.36% 
         * Recall: 26.95%
         * F-measure: 27.02%
+
+Note: to ensure correct results in evaluation, I used a [script](https://github.com/arop/ner-re-pt/blob/master/tools/nltk/outputs/check-equal.py) to show if there are any differences in the output and golden data, in terms of tokenization. In case of difference, I manually changed the files.
