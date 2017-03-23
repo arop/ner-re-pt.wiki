@@ -92,59 +92,60 @@ Check script [here](https://github.com/arop/ner-re-pt/tree/master/tools/nltk/tra
 
 Check all results [here](https://github.com/arop/ner-re-pt/tree/master/scripts/evaluation/results/nltk).
 
-**Repeat 1:**
+Results after 4 repeats:
+
 * **Categories**: 
     * NaiveBayes:
-        * Precision: 27.69% 
-        * Recall: 29.33%
-        * F-measure: 28.44%
+        * Precision: 27.57% 
+        * Recall: 28.31%
+        * F-measure: 27.87%
     * Maxent:
-        * Precision: 21.43% 
-        * Recall: 0.74%
-        * F-measure: 1.42%
+        * Precision: 19.02% 
+        * Recall: 0.51%
+        * F-measure: 0.98%
     * DecisionTree:
-        * Precision: 21.94% 
-        * Recall: 24.82%
-        * F-measure: 23.09%
+        * Precision: 23.57% 
+        * Recall: 22.17%
+        * F-measure: 22.67%
 
 * **Types**: 
     * NaiveBayes:
-        * Precision: 27.71% 
-        * Recall: 26.23%
-        * F-measure: 26.91%
+        * Precision: 27.34% 
+        * Recall: 25.54%
+        * F-measure: 26.36%
     * Maxent:
-        * Precision: 9.96% 
-        * Recall: 0.91%
-        * F-measure: 1.65%
+        * Precision: 7.38% 
+        * Recall: 0.78%
+        * F-measure: 1.41%
     * DecisionTree:
-        * Precision: 15.18% 
-        * Recall: 20.17%
-        * F-measure: 17.24%
+        * Precision: 19.86% 
+        * Recall: 21.34%
+        * F-measure: 20.35%
 
 * **SubTypes**: 
     * NaiveBayes:
-        * Precision: 20.15% 
-        * Recall: 18.81%
-        * F-measure: 19.30%
+        * Precision: 19.59% 
+        * Recall: 20.50%
+        * F-measure: 19.78%
     * Maxent:
-        * Precision: 0.08% 
-        * Recall: 0.08%
-        * F-measure: 0.07%
+        * Precision: 0.17% 
+        * Recall: 0.12%
+        * F-measure: 0.13%
     * DecisionTree:
-        * Precision: 22.79% 
-        * Recall: 31.05%
-        * F-measure: 25.73%
+        * Precision: 23.16% 
+        * Recall: 31.27%
+        * F-measure: 25.87%
 
 * **Filtered**:
     * NaiveBayes:
-        * Precision: 26.72% 
-        * Recall: 32.64%
-        * F-measure: 29.18%
+        * Precision: 27.62% 
+        * Recall: 33.34%
+        * F-measure: 30.09%
     * Maxent:
-        * Precision: 8.31% 
-        * Recall: 0.10%
-        * F-measure: 0.19%
+        * Precision: 14.44% 
+        * Recall: 0.24%
+        * F-measure: 0.48%
     * DecisionTree:
-        * Precision: 25.61% 
-        * Recall: 26.23%
-        * F-measure: 25.85%
+        * Precision: 27.36% 
+        * Recall: 26.95%
+        * F-measure: 27.02%
