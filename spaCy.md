@@ -42,6 +42,8 @@ The data for performing NER, either the untagged text and the golden standard, w
 * Tag the untagged text
 * Output both the golden data and the tagged text to CoNLL format
 
+Check script [here](https://github.com/arop/ner-re-pt/blob/master/tools/spacy/src/ner-test-spacy.py).
+
 ## Average results
 
 Check [this folder](https://github.com/arop/ner-re-pt/tree/master/scripts/evaluation/results/spacy) for all results.
