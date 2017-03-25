@@ -51,24 +51,24 @@ Check [this folder](https://github.com/arop/ner-re-pt/tree/master/scripts/evalua
 Results after 4 repeats:
 
 * **Categories:**
-    * Precision: 50.57%
-    * Recall: 46.93%
-    * F-measure: 48.66%
+    * Precision: 49.39%
+    * Recall: 40.03%
+    * F-measure: 44.18%
 
 * **Types:**
-    * Precision: 48.54%
-    * Recall: 42.46%
-    * F-measure: 45.27%
+    * Precision: 47.63%
+    * Recall: 36.59%
+    * F-measure: 41.35%
 
 * **Subtypes:**
-    * Precision: 68.33%
-    * Recall: 35.25%
-    * F-measure: 46.31%
+    * Precision: 75.67%
+    * Recall: 22.55%
+    * F-measure: 34.49%
 
 * **Filtered:**
-    * Precision: 64.56%
-    * Recall: 44.78%
-    * F-measure: 52.77%
+    * Precision: 58.46%
+    * Recall: 37.47%
+    * F-measure: 45.56%
 
 Note: to ensure correct results in evaluation, I used a script to show if there are any differences in the output and golden data, in terms of tokenization. In case of difference, I manually changed the files.
 
