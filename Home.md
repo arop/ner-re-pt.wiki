@@ -1,8 +1,8 @@
-Welcome to the ner-re-pt wiki!
+This wiki documents the development process for my master's thesis, named **Entity and relation extraction from web content**.
 
-This wiki documents the development process for my master's thesis. Firstly, the HAREM dataset was used to perform NER using available tools, namely *Stanford NER*, *NLTK*, *OpenNLP* and *spaCy*.
+First, the HAREM dataset was used to perform NER using available tools, namely *Stanford NER*, *NLTK*, *OpenNLP* and *spaCy*.
 
-Main repository folders:
+## Main repository folders
 
 * _[brat](https://github.com/arop/ner-re-pt/tree/master/brat)_: annotation tool and annotated SIGARRA's news
 * _[datasets](https://github.com/arop/ner-re-pt/tree/master/datasets)_: Keeps the datasets used
@@ -31,7 +31,7 @@ All programs were intended to be ran across HAREM with four different categories
 ## Results
 
 Taking into account only the categories, the results, ordered by _f-measure_, were:
-* Stanford CoreNLP: 53.53%
-* OpenNLP: 48.66%
-* SpaCy: 44.18%
-* NLTK: 27.87%
+* **Stanford CoreNLP**: 53.53%
+* **OpenNLP**: 48.66%
+* **SpaCy**: 44.18%
+* **NLTK**: 27.87%
