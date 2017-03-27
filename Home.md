@@ -27,3 +27,11 @@ All programs were intended to be ran across HAREM with four different categories
 * **Types**: use only types
 * **Subtypes**: use only subtypes
 * **Filtered**: use filtered categories
+
+## Results
+
+Taking into account only the categories, the results, ordered by _f-measure_, were:
+* Stanford CoreNLP: 53.53%
+* OpenNLP: 48.66%
+* SpaCy: 44.18%
+* NLTK: 27.87%
