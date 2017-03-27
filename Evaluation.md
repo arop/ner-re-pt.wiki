@@ -8,7 +8,8 @@ All results can be accessed [here](https://github.com/arop/ner-re-pt/tree/master
 1. Get golden data for each fold
 1. Join both ([script](https://github.com/arop/ner-re-pt/blob/master/scripts/evaluation/join-output-golden.sh))
 1. Evaluate each fold ([scripts](https://github.com/arop/ner-re-pt/tree/master/scripts/evaluation/run-scripts))
-1. Compute average ([script](https://github.com/arop/ner-re-pt/blob/master/scripts/evaluation/src/avg-results.py))
+1. Compute average for each repeat ([script](https://github.com/arop/ner-re-pt/blob/master/scripts/evaluation/src/avg-results.py))
+1. Compute global average ([script](https://github.com/arop/ner-re-pt/blob/master/scripts/evaluation/src/avg-results-all.py))
 
 ## Computing average algorithm
 
