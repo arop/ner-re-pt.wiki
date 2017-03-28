@@ -30,8 +30,16 @@ All programs were intended to be ran across HAREM with four different categories
 
 ## Results
 
-Taking into account only the categories, the results, ordered by _f-measure_, were:
+Taking into account only the categories, the results, ordered by _F-measure_, were:
 * **Stanford CoreNLP**: 53.53%
 * **OpenNLP**: 48.66%
 * **SpaCy**: 44.18%
 * **NLTK**: 27.87%
+
+
+| Tool | Precision | Recall | F-measure |
+| --- | --- | --- | --- |
+| Stanford CoreNLP | 56.45% | 50.97% | 53.53% |
+| OpenNLP | 50.57% | 46.93% | 48.66% |
+| SpaCy | 49.39% | 40.03% | 44.18% |
+| NLTK | 27.57% | 28.31% | 27.87% |
