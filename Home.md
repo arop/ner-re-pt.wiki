@@ -36,6 +36,7 @@ Taking into account only the categories, the results, ordered by _F-measure_, we
 * **SpaCy**: 44.18%
 * **NLTK**: 27.87%
 
+Results for categories:
 
 | Tool | Precision | Recall | F-measure |
 | --- | --- | --- | --- |
@@ -43,3 +44,12 @@ Taking into account only the categories, the results, ordered by _F-measure_, we
 | OpenNLP | 50.57% | 46.93% | 48.66% |
 | SpaCy | 49.39% | 40.03% | 44.18% |
 | NLTK | 27.57% | 28.31% | 27.87% |
+
+F-measure for all levels:
+
+| Tool | Categories | Types | Subtypes | Filtered |
+| --- | --- | --- | --- | --- | 
+| Stanford CoreNLP | 53.53% | - | - | 58.16% |
+| OpenNLP | 48.66% | 45.27% | 46.31% | 52.77% |
+| SpaCy | 44.18% | 41.35% | 34.49% | 45.56% |
+| NLTK | 27.87% | 26.36% | 19.78% | 30.09% |
