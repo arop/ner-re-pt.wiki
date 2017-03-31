@@ -8,7 +8,7 @@ For more information check [here](http://www.nltk.org/install.html).
 
 ## NLTK dataset format
 
-The input dataset for training the NER model must contain a token per line, and having the POS tag and the NER tag with BIO tagging scheme. Leave blank line to separate sentences. Example from CoNLL 2002, dutch corpus:
+The input dataset for training the NER model must contain a token per line, and having the POS tag and the NER tag with IOB tagging scheme. Leave blank line to separate sentences. Example from CoNLL 2002, dutch corpus:
 
 > "Eddy Bonte is woordvoerder van Hogeschool."
 
