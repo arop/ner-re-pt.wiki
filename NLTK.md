@@ -50,7 +50,7 @@ Steps:
         1. Give *O* tag for other tokens
 1. Join POS tagged file with entity tagged file ([script](https://github.com/arop/ner-re-pt/blob/master/tools/nltk/src/join-pos-categories.py))
     1. Iterate through both files simultaneously
-    1. For each line set *token POS-tag BIO-entity-tag*
+    1. For each line set *token POS-tag IOB-entity-tag*
 
 The tokenizing with and without categories was done simultaneously.
 Also, the golden test data was created in the conll format ([script](https://github.com/arop/ner-re-pt/blob/master/tools/nltk/src/out-conll-gold.py))
