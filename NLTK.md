@@ -46,7 +46,7 @@ Steps:
     1. Join tokenized entity tags
     1. Transform dataset, matching the entity tags using regex, giving tags to each token
         1. For token after entity tag give *B-tag*
-        1. For token after first entity token (previous step) give *I-tag*
+        1. For token after first entity token (previous step), or after an Inside (I) token, give *I-tag*
         1. Give *O* tag for other tokens
 1. Join POS tagged file with entity tagged file ([script](https://github.com/arop/ner-re-pt/blob/master/tools/nltk/src/join-pos-categories.py))
     1. Iterate through both files simultaneously
