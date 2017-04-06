@@ -40,7 +40,7 @@ Results for categories:
 
 | Tool | Precision | Recall | F-measure |
 | --- | --- | --- | --- |
-| Stanford CoreNLP | 56.45% | 50.97% | 53.53% |
+| Stanford CoreNLP | 55.67% | 51.05% | 53.22% |
 | OpenNLP | 50.57% | 46.93% | 48.66% |
 | SpaCy | 49.34% | 40.35% | 44.35% |
 | NLTK | 27.57% | 28.31% | 27.87% |
@@ -49,7 +49,7 @@ F-measure for all levels:
 
 | Tool | Categories | Types | Subtypes | Filtered |
 | --- | --- | --- | --- | --- | 
-| Stanford CoreNLP | 53.53% | - | - | 58.16% |
+| Stanford CoreNLP | 53.22% | - | - | 58.82% |
 | OpenNLP | 48.66% | 45.27% | 46.31% | 52.77% |
 | SpaCy | 44.35% | 39.40% | 35.59% | 45.78% |
 | NLTK | 27.87% | 26.36% | 19.78% | 30.09% |
