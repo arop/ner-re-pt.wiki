@@ -50,6 +50,6 @@ F-measure for all levels:
 | Tool | Categories | Types | Subtypes | Filtered |
 | --- | --- | --- | --- | --- | 
 | Stanford CoreNLP | 53.22% | - | - | 58.82% |
-| OpenNLP | 50.66% | 43.54% | 46.97% | 53.59% |
+| OpenNLP | 50.66% | 43.54% | 46.97% | 55.41% |
 | SpaCy | 44.34% | 39.76% | 35.33% | 46.09% |
 | NLTK | 27.87% | 26.36% | 19.78% | 30.09% |
