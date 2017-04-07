@@ -60,23 +60,23 @@ Check [this folder](https://github.com/arop/ner-re-pt/tree/master/scripts/evalua
 Results after 4 repeats: 
 
 * **Categories**: 
-    * Precision: 50.57%
-    * Recall: 46.93%
-    * F-measure: 48.66%
+    * Precision: 52.47%
+    * Recall: 49.03%
+    * F-measure: 50.66%
 
 * **Types**:
-    * Precision: 48.54%
-    * Recall: 42.46%
-    * F-measure: 45.27%
+    * Precision: 46.95%
+    * Recall: 40.67%
+    * F-measure: 43.54%
 
 * **Subtypes**:
-    * Precision: 68.33%
-    * Recall: 35.25%
-    * F-measure: 46.31%
+    * Precision: 68.25%
+    * Recall: 36.07%
+    * F-measure: 46.97%
 
 * **Filtered**:
-    * Precision: 64.56%
-    * Recall: 44.78%
-    * F-measure: 52.77%
+    * Precision: 65.40%
+    * Recall: 45.64%
+    * F-measure: 53.59%
 
 Note: to ensure correct results in evaluation, I used a [script](https://github.com/arop/ner-re-pt/blob/master/tools/open-nlp/outputs/check-equal.py) to show if there are any differences in the output and golden data, in terms of tokenization. In case of difference, I manually changed the files.
