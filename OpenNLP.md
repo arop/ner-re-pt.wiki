@@ -75,8 +75,8 @@ Results after 4 repeats:
     * F-measure: 46.97%
 
 * **Filtered**:
-    * Precision: 65.40%
-    * Recall: 45.64%
-    * F-measure: 53.59%
+    * Precision: 67.61%
+    * Recall: 47.20%
+    * F-measure: 55.41%
 
 Note: to ensure correct results in evaluation, I used a [script](https://github.com/arop/ner-re-pt/blob/master/tools/open-nlp/outputs/check-equal.py) to show if there are any differences in the output and golden data, in terms of tokenization. In case of difference, I manually changed the files.
