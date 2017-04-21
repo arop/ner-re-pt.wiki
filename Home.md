@@ -53,3 +53,14 @@ F-measure for all levels:
 | OpenNLP | 53.63% | 48.53% | 50.74% | 57.44% |
 | SpaCy | 46.81% | 44.04% | 37.86% | 49.22% |
 | NLTK | 28.33% | 24.88% | 20.08% | 30.32% |
+
+## Performance
+
+Training time:
+
+| Tool | Categories | Types | Subtypes | Filtered | All |
+| --- | --- | --- | --- | --- | --- |
+| Stanford CoreNLP | - | - | - | - | - |
+| OpenNLP | 23s | 53s | 46s | 17s | 1h30 |
+| SpaCy | 3min | 5min | 5min | 3min | 11h16 |
+| NLTK | - | - | - | - | - |
