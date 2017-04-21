@@ -64,3 +64,5 @@ Training time:
 | OpenNLP | 23s | 53s | 46s | 17s | 1h30 |
 | SpaCy | 3min | 5min | 5min | 3min | 11h16 |
 | NLTK | - | - | - | - | - |
+
+*All* column represents the amount of training time for every fold + repeats combined for all levels. It is important to note that Stanford CoreNLP only ran for *categories* and *filtered* level.
