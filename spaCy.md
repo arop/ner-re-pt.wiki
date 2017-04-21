@@ -51,24 +51,24 @@ Check [this folder](https://github.com/arop/ner-re-pt/tree/master/scripts/evalua
 Results after 4 repeats:
 
 * **Categories:**
-    * Precision: 49.31%
-    * Recall: 40.35%
-    * F-measure: 44.34%
+    * Precision: 51.21%
+    * Recall: 43.10%
+    * F-measure: 46.81%
 
 * **Types:**
-    * Precision: 46.03%
-    * Recall: 35.05%
-    * F-measure: 39.76%
+    * Precision: 49.76%
+    * Recall: 39.50%
+    * F-measure: 44.04%
 
 * **Subtypes:**
-    * Precision: 77.72%
-    * Recall: 23.00%
-    * F-measure: 35.33%
+    * Precision: 79.21%
+    * Recall: 24.88%
+    * F-measure: 37.86%
 
 * **Filtered:**
-    * Precision: 58.86%
-    * Recall: 38.10%
-    * F-measure: 46.09%
+    * Precision: 61.60%
+    * Recall: 41.16%
+    * F-measure: 49.22%
 
 Note: to ensure correct results in evaluation, I used a [script](https://github.com/arop/ner-re-pt/blob/master/tools/spacy/outputs/check-equal.py) to show if there are any differences in the output and golden data, in terms of tokenization. In case of difference, I manually changed the files.
 
