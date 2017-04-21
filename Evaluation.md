@@ -21,6 +21,7 @@ All results can be accessed [here](https://github.com/arop/ner-re-pt/tree/master
     * Save averages
     * Save measures for each category
 * Calculate average
+* Calculate **macro-average** for _fb1_
 * Print to file
 
 Check script [here](https://github.com/arop/ner-re-pt/blob/master/scripts/evaluation/src/avg-results.py).
