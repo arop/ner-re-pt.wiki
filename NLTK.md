@@ -96,58 +96,58 @@ Results after 4 repeats:
 
 * **Categories**: 
     * NaiveBayes:
-        * Precision: 28.16% 
-        * Recall: 28.64%
-        * F-measure: 28.33%
+        * Precision: 30.58% 
+        * Recall: 31.38%
+        * F-measure: 30.97%
     * Maxent:
-        * Precision: 17.58% 
-        * Recall: 0.43%
-        * F-measure: 0.84%
+        * Precision: 18.19% 
+        * Recall: 0.58%
+        * F-measure: 1.13%
     * DecisionTree:
-        * Precision: 20.54% 
-        * Recall: 22.86%
-        * F-measure: 21.51%
+        * Precision: 21.84% 
+        * Recall: 25.72%
+        * F-measure: 23.62%
 
 * **Types**: 
     * NaiveBayes:
-        * Precision: 25.98% 
-        * Recall: 23.95%
-        * F-measure: 24.88%
+        * Precision: 29.66% 
+        * Recall: 28.01%
+        * F-measure: 28.82%
     * Maxent:
-        * Precision: 9.70% 
-        * Recall: 0.67%
-        * F-measure: 1.23%
+        * Precision: 9.84% 
+        * Recall: 1.07%
+        * F-measure: 1.93%
     * DecisionTree:
-        * Precision: 21.14% 
-        * Recall: 20.81%
-        * F-measure: 20.74%
+        * Precision: 25.37% 
+        * Recall: 24.34%
+        * F-measure: 24.84%
 
 * **SubTypes**: 
     * NaiveBayes:
-        * Precision: 19.46% 
-        * Recall: 21.55%
-        * F-measure: 20.08%
+        * Precision: 21.15% 
+        * Recall: 22.72%
+        * F-measure: 21.91%
     * Maxent:
-        * Precision: 0.28% 
-        * Recall: 0.27%
-        * F-measure: 0.25%
+        * Precision: 0.19% 
+        * Recall: 0.28%
+        * F-measure: 0.23%
     * DecisionTree:
-        * Precision: 30.32% 
-        * Recall: 33.18%
-        * F-measure: 31.18%
+        * Precision: 27.71% 
+        * Recall: 35.81%
+        * F-measure: 31.25%
 
 * **Filtered**:
     * NaiveBayes:
-        * Precision: 27.94% 
-        * Recall: 33.47%
-        * F-measure: 30.32%
+        * Precision: 29.55% 
+        * Recall: 35.17%
+        * F-measure: 32.12%
     * Maxent:
-        * Precision: 8.84% 
-        * Recall: 0.19%
-        * F-measure: 0.37%
+        * Precision: 13.36% 
+        * Recall: 0.30%
+        * F-measure: 0.60%
     * DecisionTree:
-        * Precision: 26.04% 
-        * Recall: 27.38%
-        * F-measure: 26.45%
+        * Precision: 21.27% 
+        * Recall: 31.49%
+        * F-measure: 25.39%
 
 Note: to ensure correct results in evaluation, I used a [script](https://github.com/arop/ner-re-pt/blob/master/tools/nltk/outputs/check-equal.py) to show if there are any differences in the output and golden data, in terms of tokenization. In case of difference, I manually changed the files.
