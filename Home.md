@@ -34,7 +34,7 @@ Taking into account only the categories, the results, ordered by _F-measure_, we
 * **Stanford CoreNLP**: 56.10%
 * **OpenNLP**: 53.63%
 * **SpaCy**: 46.81%
-* **NLTK**: 28.33%
+* **NLTK**: 30.97%
 
 Results for categories:
 
@@ -43,7 +43,7 @@ Results for categories:
 | Stanford CoreNLP | 58.84% | 53.60% | 56.10% |
 | OpenNLP | 55.43% | 51.94% | 53.63% |
 | SpaCy | 51.21% | 43.10% | 46.81% |
-| NLTK | 28.16% | 28.64% | 28.33% |
+| NLTK | 30.58% | 31.38% | 30.97% |
 
 F-measure for all levels:
 
@@ -52,7 +52,7 @@ F-measure for all levels:
 | Stanford CoreNLP | 56.10% | - | - | 61.10% |
 | OpenNLP | 53.63% | 48.53% | 50.74% | 57.44% |
 | SpaCy | 46.81% | 44.04% | 37.86% | 49.22% |
-| NLTK | 28.33% | 24.88% | 20.08% | 30.32% |
+| NLTK | 30.97% | 28.82% | 21.91% | 32.12% |
 
 ## Performance
 
