@@ -56,11 +56,11 @@ F-measure for all levels:
 
 ## Performance
 
-*Estimated* average training time:
+Average training time:
 
 | Tool | Categories | Types | Subtypes | Filtered | All |
 | --- | --- | --- | --- | --- | --- |
-| Stanford CoreNLP | 12min | - | - | 5min | 11h20 |
+| Stanford CoreNLP | 11min40s | - | - | 5min09s | 11h13min |
 | OpenNLP | 23s | 53s | 46s | 17s | 1h30 |
 | SpaCy | 3min | 5min | 5min | 3min | 11h16 |
 | NLTK | 4s + 2min + 5min | 3s + 5min + 5min | 3s + 4min30 + 6min30 | 2s + 1min20 + 6min | 25h |
