@@ -61,7 +61,7 @@ Average training time:
 | Tool | Categories | Types | Subtypes | Filtered | All |
 | --- | --- | --- | --- | --- | --- |
 | Stanford CoreNLP | 11min40s | - | - | 5min09s | 11h13min |
-| OpenNLP | 23s | 53s | 46s | 17s | 1h30 |
+| OpenNLP | 22s | 52s | 44s | 16s | 1h30 |
 | SpaCy | 3min17s | 5min19s | 5min20s | 2min55s | 11h14min |
 | NLTK | 4s + 2min + 5min | 3s + 5min + 5min | 3s + 4min30 + 6min30 | 2s + 1min20 + 6min | 25h |
 
