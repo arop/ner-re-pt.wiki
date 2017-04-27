@@ -151,3 +151,13 @@ Results after 4 repeats:
         * F-measure: 25.39%
 
 Note: to ensure correct results in evaluation, I used a [script](https://github.com/arop/ner-re-pt/blob/master/tools/nltk/outputs/check-equal.py) to show if there are any differences in the output and golden data, in terms of tokenization. In case of difference, I manually changed the files.
+
+## Training time
+
+| Classifier | Categories | Types | Subtypes | Filtered | All (without filtered) |
+| --- | --- | --- | --- | --- | --- |
+| Naive Bayes | 2s | 2s | 2s | 2s | 4m19s |
+| Maximum Entropy | 1m56s | 5m23s | 4m25s | 1m12s | 7h50m |
+| Decision Tree | 5m55s | 5m54s | 5m52s | 5m58s | 11h47m |
+
+All with filtered: 24h30
