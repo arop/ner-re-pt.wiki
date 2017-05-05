@@ -80,3 +80,25 @@ Results after 4 repeats:
     * F-measure: 57.44%
 
 Note: to ensure correct results in evaluation, I used a [script](https://github.com/arop/ner-re-pt/blob/master/tools/open-nlp/outputs/check-equal.py) to show if there are any differences in the output and golden data, in terms of tokenization. In case of difference, I manually changed the files.
+
+## Hyperparameter tuning
+
+For this tool, I decided to check the influence of 2 hyperparameters: **cutoff** and **iterations**. The results are the following:
+
+** Cutoff **
+
+| Value | Categories | Types | Subtypes | Filtered |
+| --- | --- | --- | --- | --- | 
+| 0 | 49.93% | 46.73% | 47.00% | 49.27% |
+| 10 | 49.09% | 44.78% | 50.65% | 54.56% |
+
+** Iterations **
+
+| Value | Categories | Types | Subtypes | Filtered |
+| --- | --- | --- | --- | --- | 
+| 70 | 50.75% | 47.39% | 50.04% | 55.83% |
+| 80 | 50.85% | 47.51% | 50.52% | 56.27% |
+| 90 | 50.91% | 47.54% | 50.75% | 56.52% |
+| 110 | 50.94% | 47.67% | 51.22% | 57.16% |
+| 120 | 51.19% | 47.81% | 51.81% | 57.27% |
+| 130 | 51.33% | 47.68% | 54.91% | 57.30% |
