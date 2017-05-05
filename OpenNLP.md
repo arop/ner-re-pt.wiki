@@ -85,14 +85,14 @@ Note: to ensure correct results in evaluation, I used a [script](https://github.
 
 For this tool, I decided to check the influence of 2 hyperparameters: **cutoff** and **iterations**. The results are the following:
 
-** Cutoff **
+**Cutoff** *(default: 5)*
 
 | Value | Categories | Types | Subtypes | Filtered |
 | --- | --- | --- | --- | --- | 
 | 0 | 49.93% | 46.73% | 47.00% | 49.27% |
 | 10 | 49.09% | 44.78% | 50.65% | 54.56% |
 
-** Iterations **
+**Iterations** *(default: 100)*
 
 | Value | Categories | Types | Subtypes | Filtered |
 | --- | --- | --- | --- | --- | 
