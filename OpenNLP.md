@@ -93,6 +93,8 @@ For this tool, I decided to check the influence of 2 hyperparameters: **cutoff**
 | *5* | *50.90%* | *47.59%* | *50.76%* | *56.87%* |
 | 10 | 49.09% | 44.78% | 50.65% | 54.56% |
 
+![opennlp cutoff graph](http://i.imgur.com/vzvbcC7.png)
+
 **Iterations** *(default: 100)*
 
 | Value | Categories | Types | Subtypes | Filtered |
