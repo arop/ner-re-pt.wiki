@@ -57,14 +57,11 @@ Check all the results [here](https://github.com/arop/ner-re-pt/tree/master/scrip
 
 Results after 4 repeats:
 
-* **Categories**: 
-    * Precision: 58.84%
-    * Recall: 53.60%
-    * F-measure: 56.10%
-
-* **Filtered**:
-    * Precision: 69.97%
-    * Recall: 54.23%
-    * F-measure: 61.10%
+| **Level**    	| **Precision**	| **Recall** 	| **F-measure**	|
+|:------------	|-----------	|--------	|-----------	|
+| Categories 	| 58.84%    	| 53.60% 	| 56.10%    	|
+| Types      	| -         	| -      	| -         	|
+| Subtypes   	| -         	| -      	| -         	|
+| Filtered   	| 69.97%    	| 54.23% 	| 61.10%    	|
 
 **Note**: Since _types_ and _subtypes_ were too computationally demanding to run, a different _prop_ file was used in order to decrease the number of features and thus reduce the number of computational variables. However, since different features were used, it wouldn't be comparable to the other tools, so it is not displayed here.
