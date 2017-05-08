@@ -72,3 +72,17 @@ Results after 4 repeats:
 
 Note: to ensure correct results in evaluation, I used a [script](https://github.com/arop/ner-re-pt/blob/master/tools/spacy/outputs/check-equal.py) to show if there are any differences in the output and golden data, in terms of tokenization. In case of difference, I manually changed the files.
 
+##Hyperparameter tuning
+
+For this tool, I decided to check the influence of 1 hyperparameter: **iterations**. The results are the following:
+
+**Iterations** (*default: 10*)
+
+| Value | Categories | Types | Subtypes | Filtered |
+| --- | --- | --- | --- | --- | 
+| *10* | *45.70%* | *44.48%* | *39.07%* | *46.96%* |
+| 20 | 45.71% | 44.96% | 40.31% | 47.63% |
+| 30 | 46.07% | 45.11% | 41.03% | 47.65% |
+| 40 | 46.20% | 45.05% | 41.15% | 48.42% |
+| 50 | 46.14% | 45.08% | 41.55% | 47.84% |
+| 60 | 46.33% | 45.13% | 41.33% | 48.38% |
