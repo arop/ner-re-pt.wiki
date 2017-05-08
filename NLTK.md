@@ -94,61 +94,32 @@ Check all results [here](https://github.com/arop/ner-re-pt/tree/master/scripts/e
 
 Results after 4 repeats:
 
-* **Categories**: 
-    * NaiveBayes:
-        * Precision: 30.58% 
-        * Recall: 31.38%
-        * F-measure: 30.97%
-    * Maxent:
-        * Precision: 18.19% 
-        * Recall: 0.58%
-        * F-measure: 1.13%
-    * DecisionTree:
-        * Precision: 21.84% 
-        * Recall: 25.72%
-        * F-measure: 23.62%
+### NaiveBayes
 
-* **Types**: 
-    * NaiveBayes:
-        * Precision: 29.66% 
-        * Recall: 28.01%
-        * F-measure: 28.82%
-    * Maxent:
-        * Precision: 9.84% 
-        * Recall: 1.07%
-        * F-measure: 1.93%
-    * DecisionTree:
-        * Precision: 25.37% 
-        * Recall: 24.34%
-        * F-measure: 24.84%
+| Level      	| Precision 	| Recall 	| F-measure 	|
+|------------	|-----------	|--------	|-----------	|
+| Categories 	| 30.58%    	| 31.38% 	| 30.97%    	|
+| Types      	| 29.66%    	| 28.01% 	| 28.82%    	|
+| Subtypes   	| 21.15%    	| 22.72% 	| 21.91%    	|
+| Filtered   	| 29.55%    	| 35.17% 	| 32.12%    	|
 
-* **SubTypes**: 
-    * NaiveBayes:
-        * Precision: 21.15% 
-        * Recall: 22.72%
-        * F-measure: 21.91%
-    * Maxent:
-        * Precision: 0.19% 
-        * Recall: 0.28%
-        * F-measure: 0.23%
-    * DecisionTree:
-        * Precision: 27.71% 
-        * Recall: 35.81%
-        * F-measure: 31.25%
+### MaxEnt
 
-* **Filtered**:
-    * NaiveBayes:
-        * Precision: 29.55% 
-        * Recall: 35.17%
-        * F-measure: 32.12%
-    * Maxent:
-        * Precision: 13.36% 
-        * Recall: 0.30%
-        * F-measure: 0.60%
-    * DecisionTree:
-        * Precision: 21.27% 
-        * Recall: 31.49%
-        * F-measure: 25.39%
+| Level      	| Precision 	| Recall 	| F-measure 	|
+|------------	|-----------	|--------	|-----------	|
+| Categories 	| 18.19%    	| 0.58%  	| 1.13%     	|
+| Types      	| 9.84%     	| 1.07%  	| 1.93%     	|
+| Subtypes   	| 0.19%     	| 0.28%  	| 0.23%     	|
+| Filtered   	| 13.36%    	| 0.30%  	| 0.60%     	|
+
+### DecisionTree
+
+| Level      	| Precision 	| Recall 	| F-measure 	|
+|------------	|-----------	|--------	|-----------	|
+| Categories 	| 21.84%    	| 25.72% 	| 23.62%    	|
+| Types      	| 25.37%    	| 24.34% 	| 24.84%    	|
+| Subtypes   	| 27.71%    	| 35.81% 	| 31.25%    	|
+| Filtered   	| 21.27%    	| 31.49% 	| 25.39%    	|
 
 Note: to ensure correct results in evaluation, I used a [script](https://github.com/arop/ner-re-pt/blob/master/tools/nltk/outputs/check-equal.py) to show if there are any differences in the output and golden data, in terms of tokenization. In case of difference, I manually changed the files.
 
