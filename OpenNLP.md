@@ -95,5 +95,6 @@ For this tool, I decided to check the influence of 2 hyperparameters: **cutoff**
 | 130 | 51.33% | 47.68% | 54.91% | 57.30% |
 | 150 | 51.31% | 47.56% | 52.02% | 57.47% |
 | 170 | 51.52% | 47.43% | 52.61% | 57.49% |
+| 200 | 51.38% | 47.58% | 52.59% | 57.73% |
 
 ![OpenNLP iterations graph](http://i.imgur.com/i0zLeJx.png)
