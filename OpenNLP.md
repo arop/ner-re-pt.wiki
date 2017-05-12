@@ -84,7 +84,7 @@ For this tool, I decided to check the influence of 2 hyperparameters: **cutoff**
 | 7 | 50.21% | 46.34% | 50.73% | 55.25% |
 | 10 | 49.09% | 44.78% | 50.65% | 54.56% |
 
-![opennlp cutoff graph](http://i.imgur.com/vzvbcC7.png)
+![opennlp cutoff graph](http://i.imgur.com/iAWEsLW.png)
 
 **Iterations** *(default: 100)*
 
@@ -101,4 +101,4 @@ For this tool, I decided to check the influence of 2 hyperparameters: **cutoff**
 | 170 	| **51.52%** | 47.43% 	| 52.61% 	| 57.49% |
 | 200 	| 51.38% 	| 47.58% 	| 52.59% 	| **57.73%** |
 
-![OpenNLP iterations graph](http://i.imgur.com/0Tuiv9Z.png)
+![OpenNLP iterations graph](http://i.imgur.com/vO5pede.png)
