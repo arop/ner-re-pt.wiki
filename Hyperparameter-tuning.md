@@ -5,7 +5,7 @@ In order to improve and check the influence of the hyperparamenter for each tool
 | Tool  | Parameter | Default | Values |
 | :---- | --------- | ------- | ------ |
 | Stanford CoreNLP	| max iterations	| infinite | - |
-| OpenNLP		| iterations | 100	| [70 - 130, 150, 170, 200] |
+| OpenNLP		| iterations | 100	| [70 - 130, 125, 135, 150, 170, 200] |
 |			| cutoff     | 5	| [0, 3 - 7, 10] |
 | spaCy			| iterations | 10	| [10 - 60, 100] |
 | NLTK			| [ME] max iterations 	| 10 | - |
