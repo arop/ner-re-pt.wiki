@@ -73,5 +73,6 @@ For this tool, I decided to check the influence of 1 hyperparameter: **iteration
 | 40 | 46.20% | 45.05% | 41.15% | 48.42% |
 | 50 | 46.14% | 45.08% | 41.55% | 47.84% |
 | 60 | 46.33% | 45.13% | 41.33% | 48.38% |
+| 100 | 46.21% | 45.48% | 42.11% | 48.37% |
 
 ![spacy iterations graph](http://i.imgur.com/ttun2NB.png)
