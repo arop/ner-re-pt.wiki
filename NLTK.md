@@ -138,9 +138,19 @@ All with filtered: 24h30
 For this tool, I decided to check the influence of multiple hyperparameters: max iterations, min_lldelta and min_ll for MaxEnt; entropy cutoff, depth cutoff and support cutoff for DecisionTree. The results are the following:
 
 ### MaxEnt
-Max_iter (default: 10)
+**Max_iter** *(default: 10)*
 
 | Value | Categories | Types | Subtypes | Filtered |
 | --- | --- | --- | --- | --- | 
 | *10* 	| *1.11%* 	| *1.68%* 	| *0.29%* 	| *0.56%* |
 | All (10-120) 	| 1.11% 	| 1.68% 	| 0.29% 	| 0.56% |
+
+**min_lldetla** *(default: 0.1)*
+
+| Value | Categories | Types | Subtypes | Filtered |
+| --- | --- | --- | --- | --- | 
+| 0	| **22.28%**	| 1.68%	| 0.29%	| **23.97%** |
+| 0.05 	| 1.11% 	| 1.68% 	| 0.29% 	| 0.56% |
+| *0.1* | *1.11%* 	| *1.68%* 	| *0.29%* 	| *0.56%* |
+| 0.15 	| 1.11% 	| 1.68% 	| 0.29% 	| 0.56% |
+| 0.2 	| 1.11% 	| 1.68% 	| 0.29% 	| 0.56% |
