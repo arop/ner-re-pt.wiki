@@ -132,3 +132,15 @@ Note: to ensure correct results in evaluation, I used a [script](https://github.
 | Decision Tree | 5m55s | 5m54s | 5m52s | 5m58s | 11h47m |
 
 All with filtered: 24h30
+
+## Hyperparameter tuning
+
+For this tool, I decided to check the influence of multiple hyperparameters: max iterations, min_lldelta and min_ll for MaxEnt; entropy cutoff, depth cutoff and support cutoff for DecisionTree. The results are the following:
+
+### MaxEnt
+Max_iter (default: 10)
+
+| Value | Categories | Types | Subtypes | Filtered |
+| --- | --- | --- | --- | --- | 
+| *10* 	| *1.11%* 	| *1.68%* 	| *0.29%* 	| *0.56%* |
+| All (10-120) 	| 1.11% 	| 1.68% 	| 0.29% 	| 0.56% |
