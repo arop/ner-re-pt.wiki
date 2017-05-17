@@ -166,3 +166,10 @@ For this tool, I decided to check the influence of multiple hyperparameters: max
 | *10*	| *26.14%* 	| *24.24%* 	| *32.61%* 	| *28.85%* |
 | 11 	| 26.14% 	| 24.25% 	| **32.63%** 	| 28.85% |
 | 12 	| 26.14% 	| **24.28%** 	| 32.60% 	| 28.83% |
+
+**depth_cutoff** *(default: 100)*
+
+| Value | Categories | Types | Subtypes | Filtered |
+| --- | --- | --- | --- | --- | 
+| *100*	| *26.14%*	| *24.24%*	| *32.61%*	| *28.85%* |
+| 70-120 (All)	| 26.14%	| 24.24%	| 32.61%	| 28.85% |
