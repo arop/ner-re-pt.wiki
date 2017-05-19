@@ -106,3 +106,10 @@ For this tool, I decided to check the influence of 2 hyperparameters: **cutoff**
 | 200 	| 51.38% 	| 47.58% 	| 52.59% 	| **57.73%** |
 
 ![OpenNLP iterations graph](http://i.imgur.com/d90NG8l.png)
+
+
+## Results for SIGARRA News Corpus
+
+| Iterations | Cutoff | Precision | Recall | F-measure |
+| ---------- | ------ | --------- | ------ | --------- |
+| 170        | 4      | 87.87%    | 78.98% | 83.19%    |
