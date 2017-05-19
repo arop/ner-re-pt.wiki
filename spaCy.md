@@ -2,6 +2,8 @@
 
 Run command: `pip install -U spacy`
 
+Version used: 1.7.2
+
 For more information, check [here](https://spacy.io/docs/usage/).
 
 ## HAREM to spacy input
