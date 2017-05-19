@@ -84,7 +84,7 @@ For this tool, I decided to check the influence of 2 hyperparameters: **cutoff**
 | 7 | 50.21% | 46.34% | 50.73% | 55.25% |
 | 10 | 49.09% | 44.78% | 50.65% | 54.56% |
 
-![opennlp cutoff graph](https://github.com/arop/ner-re-pt/blob/master/hyperparameters-graphs/opennlp-cutoff.png)
+![opennlp cutoff graph](https://github.com/arop/ner-re-pt/blob/master/graphs/hyperparameters/opennlp/opennlp-cutoff.png)
 
 **Iterations** *(default: 100)*
 
@@ -105,7 +105,7 @@ For this tool, I decided to check the influence of 2 hyperparameters: **cutoff**
 | 180 	| 51.45% 	| 47.50% 	| 52.58% 	| 57.44% |
 | 200 	| 51.38% 	| 47.58% 	| 52.59% 	| **57.73%** |
 
-![OpenNLP iterations graph](https://github.com/arop/ner-re-pt/blob/master/hyperparameters-graphs/opennlp-iter.png)
+![OpenNLP iterations graph](https://github.com/arop/ner-re-pt/blob/master/graphs/hyperparameters/opennlp/opennlp-iter.png)
 
 
 ## Results for SIGARRA News Corpus
