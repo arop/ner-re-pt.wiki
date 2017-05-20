@@ -197,6 +197,7 @@ For this tool, I decided to check the influence of multiple hyperparameters: max
 
 | Value | Categories | Types | Subtypes | Filtered |
 | --- | --- | --- | --- | --- | 
+| 2	| 26.02%	| 24.15%	| 32.54%	| 28.65% |
 | *100*	| *26.14%*	| *24.24%*	| *32.61%*	| *28.85%* |
 | 5, 10-120 (All)	| 26.14%	| 24.24%	| 32.61%	| 28.85% |
 
