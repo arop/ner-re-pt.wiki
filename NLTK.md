@@ -195,7 +195,7 @@ For this tool, I decided to check the influence of multiple hyperparameters: max
 | Value | Categories | Types | Subtypes | Filtered |
 | --- | --- | --- | --- | --- | 
 | *100*	| *26.14%*	| *24.24%*	| *32.61%*	| *28.85%* |
-| 70-120 (All)	| 26.14%	| 24.24%	| 32.61%	| 28.85% |
+| 10-120 (All)	| 26.14%	| 24.24%	| 32.61%	| 28.85% |
 
 **entropy_cutoff** *(default: 0.05)*
 
