@@ -2,7 +2,9 @@ This wiki documents the development process for my master's thesis, named **Enti
 
 First, the HAREM dataset was used to perform NER using available tools, namely *Stanford NER*, *NLTK*, *OpenNLP* and *spaCy*. Repeated 10-fold cross validation was used to evaluate all tools, all results are present in this wiki.
 
-After evaluation all tools with the baseline configuration, I performed Hyperparameter tuning.
+After evaluation all tools with the baseline configuration, I performed a Hyperparameter study for each tool, this time using repeated holdout cross-validation.
+
+I manually annotated a subset of SIGARRA news, generating a Portuguese corpus with 905 annotated news. And finally, I trained models with each tool with this dataset.
 
 ## Main repository folders
 
@@ -17,6 +19,11 @@ After evaluation all tools with the baseline configuration, I performed Hyperpar
         * _[harem-to-stanford](https://github.com/arop/ner-re-pt/tree/master/scripts/filter-harem/harem-to-stanford)_: transform HAREM in conll format, used in stanfordNER
         * _[src](https://github.com/arop/ner-re-pt/tree/master/scripts/filter-harem/src)_: source files for scripts
         * _[run-scripts](https://github.com/arop/ner-re-pt/tree/master/scripts/filter-harem/run-scripts)_: commands to run scripts
+    * _[filter-sigarra](https://github.com/arop/ner-re-pt/tree/master/scripts/filter-sigarra)_: scripts to manipulate sigarra dataset
+        * _[sigarra-to-opennlp](https://github.com/arop/ner-re-pt/tree/master/scripts/filter-sigarra/sigarra-to-opennlp)_: transform sigarra in opennlp input format
+        * _[sigarra-to-standoff](https://github.com/arop/ner-re-pt/tree/master/scripts/filter-sigarra/sigarra-to-standoff)_: transform sigarra in standoff format, used in spacy
+        * _[src](https://github.com/arop/ner-re-pt/tree/master/scripts/filter-sigarra/src)_: source files for scripts
+        * _[run-scripts](https://github.com/arop/ner-re-pt/tree/master/scripts/filter-sigarra/run-scripts)_: commands to run scripts
 * _[tools](https://github.com/arop/ner-re-pt/tree/master/tools)_:
     * _[nltk](https://github.com/arop/ner-re-pt/tree/master/tools/nltk)_: folder to keep nltk related data/scripts
     * _[open-nlp](https://github.com/arop/ner-re-pt/tree/master/tools/open-nlp)_: folder to keep open-nlp related data/scripts
