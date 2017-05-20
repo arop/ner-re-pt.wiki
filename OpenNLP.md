@@ -112,4 +112,5 @@ For this tool, I decided to check the influence of 2 hyperparameters: **cutoff**
 
 | Iterations | Cutoff | Precision | Recall | F-measure |
 | ---------- | ------ | --------- | ------ | --------- |
+| 100        | 5      | 87.99%    | 77.96% | 82.67%    |
 | 170        | 4      | 87.87%    | 78.98% | 83.19%    |
