@@ -215,3 +215,13 @@ For this tool, I decided to check the influence of multiple hyperparameters: max
 | 0.11 	| 26.36% 		| 24.28% 		| 32.70% 		| 28.77% |
 | 0.12 	| 26.36% 		| 24.28% 		| 32.65% 		| 28.58% |
 | 0.13 	| 26.36% 		| 24.28% 		| 32.65% 		| 28.59% |
+
+
+## Results for SIGARRA News Corpus
+
+| Classifier  	| Precision 	| Recall 	| F-measure 	|
+|------------	|-----------	|--------	|-----------	|
+| NaiveBayes 	| 52.88%    	| 60.75% 	| 56.54%    	|
+| DecisionTree 	| -%    	| -% 	| -%    	|
+| MaxEnt   	| -%    	| -% 	| -%    	|
+
