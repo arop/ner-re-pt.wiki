@@ -219,9 +219,9 @@ For this tool, I decided to check the influence of multiple hyperparameters: max
 
 ## Results for SIGARRA News Corpus
 
-| Classifier  	| Precision 	| Recall 	| F-measure 	|
-|------------	|-----------	|--------	|-----------	|
-| NaiveBayes 	| 52.88%    	| 60.75% 	| 56.54%    	|
-| DecisionTree 	| -%    	| -% 	| -%    	|
-| MaxEnt   	| -%    	| -% 	| -%    	|
+| Classifier  	| Precision 	| Recall 	| F-measure 	| Params |
+|------------	|-----------	|--------	|-----------	|------- | 
+| NaiveBayes 	| 52.88%    	| 60.75% 	| 56.54%    	| - |
+| DecisionTree 	| -%    	| -% 	| -%    	| - |
+| MaxEnt   	| -%    	| -% 	| -%    	| - |
 
