@@ -225,5 +225,7 @@ For this tool, I decided to check the influence of multiple hyperparameters: max
 |------------	|-----------	|--------	|-----------	|------- | 
 | NaiveBayes 	| 52.88%    	| 60.75% 	| 56.54%    	| - |
 | DecisionTree 	| -%    	| -% 	| -%    	| - |
-| MaxEnt   	| -%    	| -% 	| -%    	| - |
+| MaxEnt   	| 64.75%    	| 52.95% 	| 58.26%    	| - |
+
+*Note*: MaxEnt could better (close to 75%), but overflowed in [repeat-1](https://github.com/arop/ner-re-pt/blob/master/scripts/evaluation/results/nltk/repeat-1/sigarra/sigarra-ME.txt).
 
