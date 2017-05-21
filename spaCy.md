@@ -83,3 +83,10 @@ For this tool, I decided to check the influence of 1 hyperparameter: **iteration
 | 120 | 46.13% 		| 45.48% 	| 41.79% 	| 49.09% |
 
 ![spacy iterations graph](http://i.imgur.com/2pnOKjM.png)
+
+## Results for SIGARRA News Corpus
+
+| Iterations | Precision | Recall | F-measure |
+| ---------- | --------- | ------ | --------- |
+| *100*      | *84.11%*  | *74.75%* | *79.16%* |
+| 110        | -%    | -% | -%    |
