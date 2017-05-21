@@ -68,7 +68,7 @@ Results after 4 repeats:
 
 Note: to ensure correct results in evaluation, I used a [script](https://github.com/arop/ner-re-pt/blob/master/tools/open-nlp/outputs/check-equal.py) to show if there are any differences in the output and golden data, in terms of tokenization. In case of difference, I manually changed the files.
 
-## Hyperparameter tuning
+## Hyperparameter study
 
 For this tool, I decided to check the influence of 2 hyperparameters: **cutoff** and **iterations**. The results are the following:
 
