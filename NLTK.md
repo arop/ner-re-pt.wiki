@@ -229,7 +229,7 @@ For this tool, I decided to check the influence of multiple hyperparameters: max
 |------------	|-----------	|--------	|-----------	|------- | 
 | NaiveBayes 	| 52.88%    	| 60.75% 	| 56.54%    	| - |
 | DecisionTree 	| 60.37%    	| 69.44% 	| 64.59%    	| Entropy_cutoff=0.08, Support_cutoff=16 |
-| DecisionTree 	| -%    	| -% 	| -%    	| default |
+| DecisionTree 	| 60.50%    	| 69.53% 	| 64.70%    	| default |
 | MaxEnt   	| 64.75%    	| 52.95% 	| 58.26%    	| Iterations=100, min_lldelta=0 |
 | MaxEnt   	| 14.91%    	| 2.65% 	| 4.51%    	| default |
 
