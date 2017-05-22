@@ -89,4 +89,4 @@ For this tool, I decided to check the influence of 1 hyperparameter: **iteration
 | Iterations | Precision | Recall | F-measure |
 | ---------- | --------- | ------ | --------- |
 | *100*      | *84.11%*  | *74.75%* | *79.16%* |
-| 110        | -%    | -% | -%    |
+| 110        | 83.29%    | 77.52% | 80.30%    |
