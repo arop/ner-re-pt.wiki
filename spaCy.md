@@ -82,7 +82,7 @@ For this tool, I decided to check the influence of 1 hyperparameter: **iteration
 | 110 | **46.60%** 	| 45.27% 	| **42.46%** 	| **49.30%** |
 | 120 | 46.13% 		| 45.48% 	| 41.79% 	| 49.09% |
 
-![spacy iterations graph](http://i.imgur.com/2pnOKjM.png)
+![spacy iterations graph](https://github.com/arop/ner-re-pt/blob/master/graphs/hyperparameters/spacy/spacy-iter.png)
 
 ## Results for SIGARRA News Corpus
 
