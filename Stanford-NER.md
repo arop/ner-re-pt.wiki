@@ -65,3 +65,18 @@ Results after 4 repeats:
 | Filtered   	| 69.97%    	| 54.23% 	| 61.10%    	|
 
 **Note**: Since _types_ and _subtypes_ were too computationally demanding to run, a different _prop_ file was used in order to decrease the number of features and thus reduce the number of computational variables. However, since different features were used, it wouldn't be comparable to the other tools, so it is not displayed here.
+
+## Hyperparameter study
+
+For this tool, I decided to check the influence of the following hyperparameters: **tolerance**. The results are the following:
+
+**Tolerance** *(default: 1e-4)*
+
+| Value | Categories | Filtered |
+| --- | --- | --- |
+| 1e-5 | 54.07% | 58.94% |
+| 5e-5 | 54.02% | **59.00%** |
+| *1e-4* | *54.15%* | *58.84%* |
+| 5e-4 | 54.02% | 58.72% |
+| 1e-3 | **54.31%** | 58.86% |
+| 5e-3 | 54.12% | 58.81% |
