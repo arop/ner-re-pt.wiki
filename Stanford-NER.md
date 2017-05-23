@@ -68,7 +68,7 @@ Results after 4 repeats:
 
 ## Hyperparameter study
 
-For this tool, I decided to check the influence of the following hyperparameters: **tolerance**. The results are the following:
+For this tool, I decided to check the influence of the following hyperparameters: **tolerance**, **epsilon**. The results are the following:
 
 **Tolerance** *(default: 1e-4)*
 
@@ -80,3 +80,12 @@ For this tool, I decided to check the influence of the following hyperparameters
 | 5e-4 | 54.02% | 58.72% |
 | 1e-3 | **54.31%** | 58.86% |
 | 5e-3 | 54.12% | 58.81% |
+
+**Epsilon** *(default: 0.01)*
+
+| Value | Categories | Filtered |
+| --- | --- | --- |
+| 0.005 | 54.15% | 58.84% |
+| *0.01* | *54.15%* | *58.84%* |
+| 0.015 | 54.15% | 58.84% |
+| 0.02 | 54.15% | 58.84% |
