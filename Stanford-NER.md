@@ -96,6 +96,6 @@ For this tool, I decided to check the influence of the following hyperparameters
 | Value | Categories | Filtered |
 | --- | --- | --- |
 | 4 | 53.47% | 58.31% |
-| 5 | 54.77% | 58.66% |
+| 5 | 53.77% | 58.66% |
 | *6* | *54.15%* | *58.84%* |
-| 7 | 54.37% | 58.97% |
+| 7 | **54.37%** | **58.97%** |
