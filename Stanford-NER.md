@@ -99,3 +99,10 @@ For this tool, I decided to check the influence of the following hyperparameters
 | 5 | 53.77% | 58.66% |
 | *6* | *54.15%* | *58.84%* |
 | 7 | **54.37%** | **58.97%** |
+
+## Results for SIGARRA News Corpus
+
+| Tolerance | Precision | Recall | F-measure |
+| --- | --- | --- | --- |
+| *1e-4* | *-%* | *-%* | *-%* |
+| 1e-3 | 90.26% | 83.31% | 86.64% |
