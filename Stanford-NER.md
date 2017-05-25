@@ -104,5 +104,5 @@ For this tool, I decided to check the influence of the following hyperparameters
 
 | Tolerance | Precision | Recall | F-measure |
 | --- | --- | --- | --- |
-| *1e-4* | *-%* | *-%* | *-%* |
+| *1e-4* | *90.09%* | *83.41%* | *86.62%* |
 | 1e-3 | 90.26% | 83.31% | 86.64% |
