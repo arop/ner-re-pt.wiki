@@ -6,6 +6,20 @@ SIGARRA is the information system of the University of Porto (UP), where every o
 
 Entity classes: *Hora* (Hour), *Evento* (Event), *Organizacao* (Organization), *Curso* (Course), *Pessoa* (Person), *Localizacao* (Location), *Data* (Date) and *UnidadeOrganica* (Organic Unit).
 
+### Distribution of entity annotations in SIGARRA news
+
+|    Entity tag   	| Number of annotated classes 	|    %   	|
+|:---------------:	|:---------------------------:	|:------:	|
+| Data            	|                        2811 	| 22.23% 	|
+| Organizacao     	|                        2320 	| 18.35% 	|
+| Pessoa          	|                        2159 	| 17.08% 	|
+| UnidadeOrganica 	|                        1814 	| 14.35% 	|
+| Localizacao     	|                        1593 	| 12.60% 	|
+| Hora            	|                        1015 	|  8.03% 	|
+| Curso           	|                         521 	|  4.12% 	|
+| Evento          	|                         411 	|  3.25% 	|
+| Total           	|                       12644 	|   100% 	|
+
 ### Entities by SIGARRA domain
 
 ![Entities by SIGARRA domain](https://github.com/arop/ner-re-pt/blob/master/graphs/sigarra/entities-by-uo.png)
