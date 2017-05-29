@@ -37,7 +37,7 @@ All programs were intended to be ran across HAREM with four different categories
 * **Subtypes**: use only subtypes
 * **Filtered**: use filtered categories
 
-## Results
+## Results for HAREM
 
 Taking into account only the categories, the results, ordered by _F-measure_, were:
 * **Stanford CoreNLP**: 56.10%
@@ -75,3 +75,12 @@ Average training time:
 | NLTK | 2s + 1m56s + 5m55s | 2s + 5m23s + 5m54s | 2s + 4m25s + 5m52s | 2s + 1m12s + 5m58s | 24h30m |
 
 **Notes:** The *All* column represents the amount of training time for every fold + repeats combined for all levels. It is important to note that Stanford CoreNLP only ran for *categories* and *filtered* level. And NLTK ran 3 different algorithms for each level, hence the high value for the *All* column.
+
+## Results for SIGARRA News Corpus
+
+| Tool | Precision | Recall | F-measure |
+| --- | --- | --- | --- |
+| Stanford CoreNLP | 90.26% | 83.31% | 86.64% |
+| OpenNLP | 87.87% | 78.98% | 83.19% |
+| SpaCy | 83.29% | 77.52% | 80.30% |
+| NLTK | 60.50% | 69.53% | 64.70% |
