@@ -1,4 +1,4 @@
-## Main steps to run Stanford NER with HAREM dataset
+## Main steps to run Stanford CpreNLP with HAREM dataset
 
 1. First download Stanford CoreNLP tool jar from its [webpage](http://stanfordnlp.github.io/CoreNLP/download.html).
 1. Navigate to the path of the *stanford-corenlp.jar*.
