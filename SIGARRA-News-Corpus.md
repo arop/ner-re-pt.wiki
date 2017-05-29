@@ -1,4 +1,4 @@
-I manually annotated a subset of SIGARRA news, from its different domains, using the [brat](http://brat.nlplab.org) tool.
+I manually annotated a subset of SIGARRA news, from its different domains, using the [brat](http://brat.nlplab.org) tool. Get dataset [here](https://github.com/arop/ner-re-pt/blob/master/datasets/sigarra-news-corpus.xml).
 
 ## Description
 
