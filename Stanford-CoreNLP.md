@@ -81,6 +81,8 @@ For this tool, I decided to check the influence of the following hyperparameters
 | 1e-3 | **54.31%** | 58.86% |
 | 5e-3 | 54.12% | 58.81% |
 
+![Stanford CoreNLP Tolerance values](https://github.com/arop/ner-re-pt/raw/master/graphs/hyperparameters/stanford/stanford-tolerance.png)
+
 **Epsilon** *(default: 0.01)*
 
 | Value | Categories | Filtered |
