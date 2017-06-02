@@ -11,7 +11,7 @@ Apart from the HAREM collection, this is the only publicly available Portuguese 
 ### Distribution of entity annotations in SIGARRA news
 
 |    Entity tag   	| Number of annotated classes 	|    %   	|
-|---------------	|---------------------------	|------	|
+|---------------	|---------------------------:	|------:	|
 | Data            	|                        2811 	| 22.23% 	|
 | Organizacao     	|                        2320 	| 18.35% 	|
 | Pessoa          	|                        2159 	| 17.08% 	|
