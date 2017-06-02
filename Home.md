@@ -30,10 +30,10 @@ I manually annotated a subset of SIGARRA news, generating a Portuguese corpus wi
     * _[spacy](https://github.com/arop/ner-re-pt/tree/master/tools/spacy)_: folder to keep spaCy related data/scripts
     * _[stanford-ner](https://github.com/arop/ner-re-pt/tree/master/tools/stanford-ner)_: folder to keep Stanford CoreNLP related data/scripts
 
-All programs were intended to be ran across HAREM with four different categories:
+All tools were intended to be ran across HAREM with four different entity levels:
 
 * **Categories**: use only categories
 * **Types**: use only types
 * **Subtypes**: use only subtypes
-* **Filtered**: use filtered categories
+* **Filtered**: use filtered categories (subset of categories)
 
