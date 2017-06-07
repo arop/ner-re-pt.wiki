@@ -22,7 +22,7 @@ Examples for each one [here](http://www.linguateca.pt/aval_conjunta/HAREM/Exempl
 
 Used [lxml](http://lxml.de/) for XML related methods.
 
-1. Strip tags from unnecessary categories, types and subtypes
+1. Strip tags from unnecessary categories, types and subtypes (for filtered level)
     1. Removed categories: ['OBRA','COISA','ABSTRACCAO','OUTRO']
     1. Removed types: ['CARGO','GRUPOCARGO','GRUPOMEMBRO','MEMBRO','GRUPOIND','POVO', 'EFEMERIDE','VIRTUAL']
     1. Removed subtypes: ['REGIAO','OUTRO','AGUAMASSA','AGUACURSO','RELEVO','PLANETA','ADMINISTRACAO']
