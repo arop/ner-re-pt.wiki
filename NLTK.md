@@ -235,3 +235,6 @@ For this tool, I decided to check the influence of multiple hyperparameters: max
 
 *Note*: MaxEnt could better (close to 75%), but overflowed in [repeat-1](https://github.com/arop/ner-re-pt/blob/master/scripts/evaluation/results/nltk/repeat-1/sigarra/sigarra-ME.txt).
 
+## Resources
+
+Get the generated models in the [[Resources]] page.
