@@ -37,6 +37,18 @@ Average training time:
 
 **Notes:** The *All* column represents the amount of training time for every fold + repeats combined for all levels. It is important to note that Stanford CoreNLP only ran for *categories* and *filtered* level. And NLTK ran 3 different algorithms for each level, hence the high value for the *All* column.
 
+## Hyperparameter study results
+
+|       Tool       	| Default F-measure 	|      Best configurations      	| Best F-measure 	|
+|:----------------:	|:-----------------:	|:-----------------------------:	|:--------------:	|
+| Stanford CoreNLP 	|            54.14% 	| tolerance=1e-3                	|         54.31% 	|
+| OpenNLP          	|            50.90% 	| cutoff=4                      	|         52.38% 	|
+| OpenNLP          	|            50.90% 	| iterations=170                	|         51.52% 	|
+| SpaCy            	|             54.70 	| iterations=110                	|         46.60% 	|
+| NLTK DT          	|            26.14% 	| entropy_cutoff=0.08           	|         26.63% 	|
+| NLTK DT          	|            26.14% 	| support_cutoff=16             	|         26.18% 	|
+| NLTK ME          	|             1.11% 	| min_lldelta=0, iterations=100 	|         35.24% 	|
+
 ## Results for SIGARRA News Corpus
 
 **Repeated holdout**
