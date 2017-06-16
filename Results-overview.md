@@ -39,9 +39,20 @@ Average training time:
 
 ## Results for SIGARRA News Corpus
 
+**Repeated holdout**
+
 | Tool | Precision | Recall | F-measure |
 | --- | --- | --- | --- |
 | Stanford CoreNLP | 90.26% | 83.31% | 86.64% |
 | OpenNLP | 87.87% | 78.98% | 83.19% |
 | SpaCy | 83.29% | 77.52% | 80.30% |
 | NLTK | 60.50% | 69.53% | 64.70% |
+
+**10-fold cross validation**
+
+| Tool | Precision | Recall | F-measure |
+| --- | --- | --- | --- |
+| Stanford CoreNLP | 89.81% | 83.95% | 86.78% |
+| OpenNLP | 88.03% | 79.85% | 83.74% |
+| SpaCy | 83.95% | 78.76% | 81.27% |
+| NLTK | -% | -% | -% |
