@@ -86,10 +86,19 @@ For this tool, I decided to check the influence of 1 hyperparameter: **iteration
 
 ## Results for SIGARRA News Corpus
 
+**Repeated holdout**
+
 | Iterations | Precision | Recall | F-measure |
 | ---------- | --------- | ------ | --------- |
 | *10*      | *84.11%*  | *74.75%* | *79.16%* |
 | 110        | 83.29%    | 77.52% | 80.30%    |
+
+**Repeated 10-fold cross validation**
+
+| Iterations | Precision | Recall | F-measure |
+| ---------- | --------- | ------ | --------- |
+| *10*      | *-%*  | *-%* | *-%* |
+| 110        | 83.95%    | 78.76% | 81.27%    |
 
 ## Resources
 
