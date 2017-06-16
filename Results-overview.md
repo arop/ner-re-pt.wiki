@@ -48,7 +48,7 @@ Average training time:
 | SpaCy | 83.29% | 77.52% | 80.30% |
 | NLTK | 60.50% | 69.53% | 64.70% |
 
-**10-fold cross validation**
+**Repeated 10-fold cross validation**
 
 | Tool | Precision | Recall | F-measure |
 | --- | --- | --- | --- |
