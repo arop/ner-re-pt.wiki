@@ -225,6 +225,8 @@ For this tool, I decided to check the influence of multiple hyperparameters: max
 
 ## Results for SIGARRA News Corpus
 
+**Repeated holdout**
+
 | Classifier  	| Precision 	| Recall 	| F-measure 	| Params |
 |------------	|-----------	|--------	|-----------	|------- | 
 | NaiveBayes 	| 52.88%    	| 60.75% 	| 56.54%    	| - |
@@ -232,6 +234,16 @@ For this tool, I decided to check the influence of multiple hyperparameters: max
 | DecisionTree 	| 60.50%    	| 69.53% 	| 64.70%    	| default |
 | MaxEnt   	| 64.75%    	| 52.95% 	| 58.26%    	| Iterations=100, min_lldelta=0 |
 | MaxEnt   	| 14.91%    	| 2.65% 	| 4.51%    	| default |
+
+**Repeated 10-fold cross validation**
+
+| Classifier  	| Precision 	| Recall 	| F-measure 	| Params |
+|------------	|-----------	|--------	|-----------	|------- | 
+| NaiveBayes 	| -%    	| -% 	| -%    	| - |
+| DecisionTree 	| -%    	| -% 	| -%    	| Entropy_cutoff=0.08, Support_cutoff=16 |
+| DecisionTree 	| -%    	| -% 	| -%    	| default |
+| MaxEnt   	| -%    	| -% 	| -%    	| Iterations=100, min_lldelta=0 |
+| MaxEnt   	| -%    	| -% 	| -%    	| default |
 
 *Note*: MaxEnt could better (close to 75%), but overflowed in [repeat-1](https://github.com/arop/ner-re-pt/blob/master/scripts/evaluation/results/nltk/repeat-1/sigarra/sigarra-ME.txt).
 
