@@ -110,10 +110,19 @@ For this tool, I decided to check the influence of 2 hyperparameters: **cutoff**
 
 ## Results for SIGARRA News Corpus
 
+**Repeated holdout**
+
 | Iterations | Cutoff | Precision | Recall | F-measure |
 | ---------- | ------ | --------- | ------ | --------- |
 | *100*      | *5*    | *87.99%*  | *77.96%* | *82.67%* |
 | 170        | 4      | 87.87%    | 78.98% | 83.19%    |
+
+**Repeated 10-fold cross validation**
+
+| Iterations | Cutoff | Precision | Recall | F-measure |
+| ---------- | ------ | --------- | ------ | --------- |
+| *100*      | *5*    | *88.43%*  | *79.12%* | *83.52%* |
+| 170        | 4      | 88.03%    | 79.85% | 83.74%    |
 
 ## Resources
 
