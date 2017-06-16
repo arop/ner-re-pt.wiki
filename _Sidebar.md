@@ -16,3 +16,6 @@
 [[SpaCy]]
 
 [[NLTK]]
+
+# Resources
+[[Resources]]
