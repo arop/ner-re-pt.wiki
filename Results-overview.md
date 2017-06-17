@@ -67,4 +67,4 @@ Average training time:
 | Stanford CoreNLP | 89.81% | 83.95% | 86.78% |
 | OpenNLP | 88.03% | 79.85% | 83.74% |
 | SpaCy | 83.95% | 78.76% | 81.27% |
-| NLTK | -% | -% | -% |
+| NLTK | 56.03% | 70.32% | 62.37% |
