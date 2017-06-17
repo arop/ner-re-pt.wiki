@@ -239,11 +239,11 @@ For this tool, I decided to check the influence of multiple hyperparameters: max
 
 | Classifier  	| Precision 	| Recall 	| F-measure 	| Params |
 |------------	|-----------	|--------	|-----------	|------- | 
-| NaiveBayes 	| -%    	| -% 	| -%    	| - |
-| DecisionTree 	| -%    	| -% 	| -%    	| Entropy_cutoff=0.08, Support_cutoff=16 |
-| DecisionTree 	| -%    	| -% 	| -%    	| default |
-| MaxEnt   	| -%    	| -% 	| -%    	| Iterations=100, min_lldelta=0 |
-| MaxEnt   	| -%    	| -% 	| -%    	| default |
+| NaiveBayes 	| 54.47%    	| 62.86% 	| 58.36%    	| - |
+| DecisionTree 	| 55.93%    	| 70.21% 	| 62.26%    	| Entropy_cutoff=0.08, Support_cutoff=16 |
+| DecisionTree 	| 56.03%    	| 70.32% 	| 62.37%    	| default |
+| MaxEnt   	| 45.30%    	| 33.47% 	| 38.49%    	| Iterations=100, min_lldelta=0 |
+| MaxEnt   	| 16.29%    	| 3.03% 	| 5.11%    	| default |
 
 *Note*: MaxEnt could better (close to 75%), but overflowed in [repeat-1](https://github.com/arop/ner-re-pt/blob/master/scripts/evaluation/results/nltk/repeat-1/sigarra/sigarra-ME.txt).
 
