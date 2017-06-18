@@ -64,7 +64,7 @@ Average training time:
 
 | Tool | Precision | Recall | F-measure |
 | --- | --- | --- | --- |
-| Stanford CoreNLP | 89.81% | 83.95% | 86.78% |
+| Stanford CoreNLP | 89.80% | 84.10% | 86.86% |
 | OpenNLP | 88.03% | 79.85% | 83.74% |
 | SpaCy | 83.95% | 78.76% | 81.27% |
 | NLTK | 56.03% | 70.32% | 62.37% |
