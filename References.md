@@ -9,3 +9,5 @@ In this project I used multiple tools, I do not own any of them.
 * [NLTK](http://www.nltk.org/): Jacob Perkins. *Python 3 Text Processing with NLTK 3 Cookbook*. Packt Publishing, 2014.
 
 * [NLTK trainer](https://github.com/japerk/nltk-trainer):  Jacob Perkins. NLTK trainer. https://github.com/japerk/nltk-trainer, 2011.
+
+* [Brat rapid annotation tool](http://brat.nlplab.org):  Pontus Stenetorp, Sampo Pyysalo, Goran Topi´c, Tomoko Ohta, Sophia Ananiadou, and Jun’ichi Tsujii. brat: a web-based tool for NLP-assisted text annotation. In *Proceedings of the Demonstrations Session at EACL 2012, Avignon, France, April 2012*. Association for Computational Linguistics.
