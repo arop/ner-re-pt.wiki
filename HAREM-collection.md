@@ -1,6 +1,6 @@
 All of HAREM's resources can be downloaded [here](http://www.linguateca.pt/HAREM/PacoteRecursosSegundoHAREM.zip), which includes the dataset and the golden collection, all of the participants results and extra programs available in the HAREM conference.
 
-It is comprised of 129 annotated documents. With texts in both native Portuguese (pt-PT, ~60%) and brazilian Portuguese (br-PT, ~40%).
+It is comprised of 129 annotated documents. With texts in both native Portuguese (pt-PT, ~60%) and brazilian Portuguese (pt-BR, ~40%).
 
 ## HAREM categories, types and subtypes
 * **ABSTRACAO**: DISCIPLINA, ESTADO, IDEIA, NOME, OUTRO
