@@ -1,4 +1,4 @@
-This wiki documents the development process for my master's thesis, named **Named entity extraction from Portuguese web text**.
+This wiki documents the development process for [my master's thesis](http://hdl.handle.net/10216/106094), named **Named entity extraction from Portuguese web text**.
 
 First, the HAREM dataset was used to perform NER using available tools, namely [[Stanford CoreNLP]], [[NLTK]], [[OpenNLP]] and [[spaCy]]. Repeated 10-fold cross validation was used to evaluate all tools, all results are present in this wiki. More info on the [[HAREM collection]] on its page.
 
