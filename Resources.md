@@ -21,3 +21,9 @@ Pre-trained models for named entity recognition in Portuguese, using the followi
 ## HAREM collection into other formats
 
 The HAREM collection into the 4 different formats, one for each tool (OpenNLP, Stanford CoreNLP, spaCy and NLTK), divided into the 3 entity levels. Get them [here](https://github.com/arop/ner-re-pt/tree/master/datasets/harem).
+
+## Master thesis
+
+My master thesis on this topic (NER for Portuguese), with all the development explained in detail.
+
+*Ref*: André Pires (2017). *Named entity extraction from Portuguese web text*. Master thesis, Faculty of Engineering University of Porto. Retrieved from [http://hdl.handle.net/10216/106094](http://hdl.handle.net/10216/106094). 
