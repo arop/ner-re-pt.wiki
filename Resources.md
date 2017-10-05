@@ -18,9 +18,9 @@ Pre-trained models for named entity recognition in Portuguese, using the followi
 
 *Ref*: André Pires. SIGARRA News Corpus NER Models for OpenNLP, Stanford CoreNLP, spaCy, NLTK. [https://rdm.inesctec.pt/dataset/cs-2017-006](https://rdm.inesctec.pt/dataset/cs-2017-006), jun 2017.
 
-## HAREM collection into other formats
+## HAREM collection in other formats
 
-The HAREM collection into the 4 different formats, one for each tool (OpenNLP, Stanford CoreNLP, spaCy and NLTK), divided into the 3 entity levels. Get them [here](https://github.com/arop/ner-re-pt/tree/master/datasets/harem).
+The HAREM collection in the 4 different formats, one for each tool (OpenNLP, Stanford CoreNLP, spaCy and NLTK), divided into the 3 entity levels. Get them [here](https://github.com/arop/ner-re-pt/tree/master/datasets/harem).
 
 ## Master thesis
 
